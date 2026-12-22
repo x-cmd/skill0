@@ -13,7 +13,7 @@ Das LLM nimmt laufend Allgemeinwissen auf; die Aufgabe von skill0 ist es, Konven
 
 ## Sub-Skills bilden einen gerichteten Graphen über 4 Buckets
 
-Buckets: `core/`, `data/`, `it/`, `life/`. Pfad: `<bucket>/<slug>/SKILL.md`. Der maschinenlesbare Katalog (Name + Beschreibung) liegt in [index.tsv](index.tsv). Ein Dokument lag früher hier als Manager-/Lifestyle-Interaktionsleitfaden; es wurde nach [.x-cmd/todo/ai-human-interaction-guide.md](../../.x-cmd/todo/ai-human-interaction-guide.md) verschoben, da es nicht Teil des skill0-Graphen ist.
+Buckets: `core/`, `data/`, `it/`, `life/`. Pfad: `<bucket>/<slug>/SKILL.md`. Der maschinenlesbare Katalog (Name + Beschreibung) liegt in [index.tsv](index.tsv). Ein Dokument lag früher hier als Manager-/Lifestyle-Interaktionsleitfaden; es wurde nach `.x-cmd/todo/ai-human-interaction-guide.md` verschoben, da es nicht Teil des skill0-Graphen ist.
 
 ## Ziel → Schlüsselresultate → x-rule ist der OKR-Workflow
 

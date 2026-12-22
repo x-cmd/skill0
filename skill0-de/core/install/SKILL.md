@@ -77,4 +77,4 @@ Erfordert, dass der Ziel-Paketmanager installiert ist.
 
 - [x-cmd](../x-cmd/SKILL.md) — übergeordneter Einstieg, vor dem install steht
 - [agent-browser](../../it/agent-browser/SKILL.md) — install leitet zu agent-browser weiter, wenn es keine Binary gibt
-- [env](../env/SKILL.md) — install und env teilen sich die x-Kanal-Architektur
+- [env](../../it/env/SKILL.md) — install und env teilen sich die x-Kanal-Architektur

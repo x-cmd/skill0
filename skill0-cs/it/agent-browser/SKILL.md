@@ -53,6 +53,6 @@ Data se hromadí — pravidelné čištění najdete v [CLEANUP.md](CLEANUP.md).
 
 ## Související
 
-- [install](../install/SKILL.md) — instalace/spuštění přes kanály x install
-- [devloop](../devloop/SKILL.md) — používá se pro vizuální ověření před/po v devloop
+- [install](../../core/install/SKILL.md) — instalace/spuštění přes kanály x install
+- [devloop](../../core/devloop/SKILL.md) — používá se pro vizuální ověření před/po v devloop
 - [lovable](../../life/lovable/SKILL.md) — lovable vede webové ověřování přes agent-browser

@@ -57,4 +57,4 @@ Zaczyna od podstaw. Planowane dodatki:
 ## Powiązane
 
 - [csv](../csv/SKILL.md) — siostrzane narzędzie do formatu kolumnowego (CSV)
-- [ontology-database](../ontology-database/SKILL.md) — log ondb jest w formacie TSV
+- [ontology-database](../../core/ontology-database/SKILL.md) — log ondb jest w formacie TSV

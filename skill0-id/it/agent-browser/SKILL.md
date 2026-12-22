@@ -53,6 +53,6 @@ Data akan menumpuk — lihat [CLEANUP.md](CLEANUP.md) untuk pembersihan berkala.
 
 ## Terkait
 
-- [install](../install/SKILL.md) — instalasi/pelancaran lewat kanal x install
-- [devloop](../devloop/SKILL.md) — dipakai untuk verifikasi visual sebelum/sesudah di devloop
+- [install](../../core/install/SKILL.md) — instalasi/pelancaran lewat kanal x install
+- [devloop](../../core/devloop/SKILL.md) — dipakai untuk verifikasi visual sebelum/sesudah di devloop
 - [lovable](../../life/lovable/SKILL.md) — lovable mengarahkan verifikasi web lewat agent-browser

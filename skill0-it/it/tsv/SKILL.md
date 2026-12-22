@@ -57,4 +57,4 @@ Si parte dall'essenziale. Aggiungeremo:
 ## Related
 
 - [csv](../csv/SKILL.md) — strumento fratello per un altro formato colonnare (CSV)
-- [ontology-database](../ontology-database/SKILL.md) — il log di ondb è TSV
+- [ontology-database](../../core/ontology-database/SKILL.md) — il log di ondb è TSV

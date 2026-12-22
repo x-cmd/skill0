@@ -67,5 +67,5 @@ Starting with the essentials. Will add:
 
 ## Related
 
-- [install](../install/SKILL.md) — x env use is one of install’s channels
-- [x-cmd](../x-cmd/SKILL.md) — umbrella entry point for env
+- [install](../../core/install/SKILL.md) — x env use is one of install’s channels
+- [x-cmd](../../core/x-cmd/SKILL.md) — umbrella entry point for env

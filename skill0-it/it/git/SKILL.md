@@ -59,4 +59,4 @@ Dopo aver installato x-cmd, `x git --help` per tutte le opzioni.
 
 ## Related
 
-- [repo](../repo/SKILL.md) — scopri/gestisci i repo con x repo
+- [repo](../../core/repo/SKILL.md) — scopri/gestisci i repo con x repo

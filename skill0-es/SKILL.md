@@ -13,7 +13,7 @@ El LLM absorbe el sentido común de forma continua; el trabajo de skill0 es codi
 
 ## Las sub-skills forman un grafo dirigido en 4 grupos
 
-Grupos: `core/`, `data/`, `it/`, `life/`. Ruta: `<bucket>/<slug>/SKILL.md`. El catálogo legible por máquina (nombre + descripción) está en [index.tsv](index.tsv). Antes vivía aquí un documento que hacía de guía de interacción gestor/estilo de vida; se movió a [.x-cmd/todo/ai-human-interaction-guide.md](../../.x-cmd/todo/ai-human-interaction-guide.md) porque no forma parte del grafo de skill0.
+Grupos: `core/`, `data/`, `it/`, `life/`. Ruta: `<bucket>/<slug>/SKILL.md`. El catálogo legible por máquina (nombre + descripción) está en [index.tsv](index.tsv). Antes vivía aquí un documento que hacía de guía de interacción gestor/estilo de vida; se movió a `.x-cmd/todo/ai-human-interaction-guide.md` porque no forma parte del grafo de skill0.
 
 ## Objetivo → keyresults → x-rule es el flujo OKR
 

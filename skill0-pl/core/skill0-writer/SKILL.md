@@ -82,7 +82,7 @@ Zbieraj dwa typy: **odnośniki główne** (punkty wejścia takie jak `llms.txt`,
 - **Pliki podrzędne (CLEANUP.md, references/*)** mogą być dłuższe niż SKILL.md, ale pierwsze 20 linii nadal niesie ciężar (ta sama piramida).
 - **MUST** linkować do każdego pliku podrzędnego z jego nadrzędnego SKILL.md (wymagany odnośnik w przód). Odnośnik wstecz do nadrzędnego SKILL.md z pliku podrzędnego jest **opcjonalny** — pliki usecase odwołują się do rodzica implicite przez swoją ścieżkę. Egzekwowane przez `sw-1000-no-orphan-docs` w [skill0-writer.rule.yml](skill0-writer.rule.yml).
 - **Spekulacje** — podawaj fakty sprawdzone albo oznacz „nieprzetestowane".
-- **Emoji**, chyba że temat umiejętności tego wymaga.
+- Unikaj **emoji**, chyba że temat umiejętności tego wymaga.
 
 ## Powiązane
 

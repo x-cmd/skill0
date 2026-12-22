@@ -120,5 +120,5 @@ Cổng vào cho AI agent.
 ## Liên quan
 
 - [install](../install/SKILL.md) — install là một trong các kênh của x-cmd
-- [env](../env/SKILL.md) — env là một kênh khác của x-cmd
+- [env](../../it/env/SKILL.md) — env là một kênh khác của x-cmd
 - [agent-browser](../../it/agent-browser/SKILL.md) — agent-browser là một kênh khác của x-cmd

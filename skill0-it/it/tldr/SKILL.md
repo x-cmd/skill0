@@ -62,4 +62,4 @@ Si parte dall'essenziale. Aggiungeremo:
 ## Related
 
 - [git](../git/SKILL.md) — tldr dei sottocomandi git più usati
-- [install](../install/SKILL.md) — tldr dei sottocomandi install
+- [install](../../core/install/SKILL.md) — tldr dei sottocomandi install

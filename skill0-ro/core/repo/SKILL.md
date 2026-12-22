@@ -15,7 +15,7 @@ Toate clonările converg la `~/.x-repo/<provider>/<owner>/<name>`. Aceeași cale
 
 - bare: `~/.x-repo/.bare/<provider>/<owner>/<name>.git`
 - wt implicit: `~/.x-repo/<provider>/<owner>/<name>`
-- wt proiectat: `~/.x-repo/<provider>/<owner>/<name>@<wtname>`
+- wt cu nume: `~/.x-repo/<provider>/<owner>/<name>@<wtname>`
 
 `@<wtname>` — wtname e orice identificator pentru acest workspace: nume de agent/worker, nume de branch, tag, SHA scurt, id de issue, string liber. `/` din wtname se codifică în `~`.
 
@@ -35,7 +35,7 @@ x repo which <id>[@<wtname>]     # resolve id to absolute path
 
 ## Nu
 
-- `rm -rf` pe un worktree proiectat. Lăsă intrări stale în registrul `worktrees/` al bare-ului. Folosește `x repo wt rm`. Dacă e obligatoriu, rulează `git -C <bare> worktree prune` după.
+- `rm -rf` pe un worktree cu nume. Lăsă intrări stale în registrul `worktrees/` al bare-ului. Folosește `x repo wt rm`. Dacă e obligatoriu, rulează `git -C <bare> worktree prune` după.
 
 ## Related
 

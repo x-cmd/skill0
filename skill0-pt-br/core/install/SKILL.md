@@ -78,4 +78,4 @@ Requer que o gerenciador de pacotes alvo esteja instalado.
 
 - [x-cmd](../x-cmd/SKILL.md) — entrada guarda-chuva que serve de fachada para o install
 - [agent-browser](../../it/agent-browser/SKILL.md) — o install encaminha para o agent-browser quando não existe binário
-- [env](../env/SKILL.md) — install e env compartilham a arquitetura de canais x
+- [env](../../it/env/SKILL.md) — install e env compartilham a arquitetura de canais x

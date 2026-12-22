@@ -28,7 +28,7 @@ Ieșire: `target, total, rank, block, reason, <dim> (X%), evidence`. Total 0–1
 Mai multe exemple: [EXAMPLE.md](EXAMPLE.md).
 ## Modelul cu două fișiere
 - `*.score.yml` — Standard reutilizabil: dimensiuni, factori, descrieri
-- `**.score.tsv` — Ținte + scoruri + dovezi; coloana 1 = numele țintei
+- `*.score.tsv` — Ținte + scoruri + dovezi; coloana 1 = numele țintei
 `x score compute <yml> <tsv>` e identic cu `python compute.py`.
 ## Scenarii de aplicare
 1. **Oferă agenților un flux de decizie.** score.yml ancorează agentul într-un proces structurat — agentul urmează standardul, nu dispoziția mesajului din urmă.

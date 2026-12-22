@@ -77,4 +77,4 @@ Requires the target package manager to be installed.
 
 - [x-cmd](../x-cmd/SKILL.md) — umbrella entry that fronts install
 - [agent-browser](../../it/agent-browser/SKILL.md) — install routes to agent-browser when no binary exists
-- [env](../env/SKILL.md) — install and env share x-channel architecture
+- [env](../../it/env/SKILL.md) — install and env share x-channel architecture

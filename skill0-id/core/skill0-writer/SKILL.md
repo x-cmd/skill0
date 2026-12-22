@@ -82,7 +82,7 @@ Kumpulkan dua jenis: **tautan akar** (titik masuk seperti `llms.txt`, indeks dok
 - **Sub-file (CLEANUP.md, references/*)** boleh lebih panjang dari SKILL.md tapi 20 baris pertamanya tetap menanggung beban (piramida yang sama).
 - **WAJIB** menautkan setiap sub-file dari SKILL.md induknya (tautan maju wajib). Tautan balik ke SKILL.md induk dari sub-file bersifat **opsional** — file usecase merujuk induknya secara implisit lewat path-nya. Ditegakkan oleh `sw-1000-no-orphan-docs` di [skill0-writer.rule.yml](skill0-writer.rule.yml).
 - **Spekulasi** — nyatakan fakta yang sudah diuji, atau beri label "belum diuji".
-- **Emoji** kecuali topik skill memang memerlukannya.
+- Hindari **emoji** kecuali topik skill memang memerlukannya.
 
 ## Terkait
 

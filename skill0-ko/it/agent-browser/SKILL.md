@@ -53,6 +53,6 @@ agent-browser close --all
 
 ## 관련 스킬
 
-- [install](../install/SKILL.md) — x install 채널을 통한 설치/실행
-- [devloop](../devloop/SKILL.md) — devloop 에서 시각적 전후 검증에 사용
+- [install](../../core/install/SKILL.md) — x install 채널을 통한 설치/실행
+- [devloop](../../core/devloop/SKILL.md) — devloop 에서 시각적 전후 검증에 사용
 - [lovable](../../life/lovable/SKILL.md) — lovable 이 웹 검증을 agent-browser 로 라우팅

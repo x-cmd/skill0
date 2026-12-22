@@ -13,7 +13,7 @@ LLM은 상식을 계속 흡수한다. skill0의 일은 관례와 출처 포인�
 
 ## 서브스킬은 4개 버킷에 걸친 방향 그래프를 이룬다
 
-버킷: `core/`, `data/`, `it/`, `life/`. 경로: `<bucket>/<slug>/SKILL.md`. 기계가 읽을 수 있는 카탈로그(name + description)는 [index.tsv](index.tsv)에 있다. 이곳에는 예전에 manager/lifestyle 상호작용 가이드로 쓰이던 문서 한 편이 있었는데, skill0 그래프의 일부가 아니므로 [.x-cmd/todo/ai-human-interaction-guide.md](../../.x-cmd/todo/ai-human-interaction-guide.md)로 옮겼다.
+버킷: `core/`, `data/`, `it/`, `life/`. 경로: `<bucket>/<slug>/SKILL.md`. 기계가 읽을 수 있는 카탈로그(name + description)는 [index.tsv](index.tsv)에 있다. 이곳에는 예전에 manager/lifestyle 상호작용 가이드로 쓰이던 문서 한 편이 있었는데, skill0 그래프의 일부가 아니므로 `.x-cmd/todo/ai-human-interaction-guide.md`로 옮겼다.
 
 ## 목표 → keyresults → x-rule 가 OKR 워크플로다
 

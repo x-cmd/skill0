@@ -82,7 +82,7 @@ Sammle zwei Arten: **Root-Links** (Einstiegspunkte wie `llms.txt`, Doku-Index) u
 - **Sub-Dateien (CLEANUP.md, references/*)** dürfen länger sein als SKILL.md, aber die ersten 20 Zeilen tragen weiterhin die Last (gleiche Pyramide).
 - **MUSS** von der übergeordneten SKILL.md auf jede Sub-Datei verlinken (Vorwärtslink Pflicht). Ein Rücklink zur übergeordneten SKILL.md aus einer Sub-Datei ist **optional** — usecase-Dateien referenzieren den Elternteil implizit über ihren Pfad. Durchgesetzt von `sw-1000-no-orphan-docs` in [skill0-writer.rule.yml](skill0-writer.rule.yml).
 - **Spekulation** — gib getestete Fakten an oder kennzeichne sie als "ungeprüft".
-- **Emojis**, sofern das Thema des Skills sie nicht verlangt.
+- **Emojis** vermeiden, sofern das Thema des Skills sie nicht verlangt.
 
 ## Verwandt
 

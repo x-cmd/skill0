@@ -59,4 +59,4 @@ x git hook
 
 ## Related
 
-- [repo](../repo/SKILL.md) — 通過 x repo 發現 / 管理 repo
+- [repo](../../core/repo/SKILL.md) — 通過 x repo 發現 / 管理 repo

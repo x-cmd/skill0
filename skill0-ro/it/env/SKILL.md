@@ -67,5 +67,5 @@ Pornim de la esențial. Vom adăuga:
 
 ## Related
 
-- [install](../install/SKILL.md) — `x env use` e unul dintre canalele lui install
-- [x-cmd](../x-cmd/SKILL.md) — punct de intrare umbrella pentru env
+- [install](../../core/install/SKILL.md) — `x env use` e unul dintre canalele lui install
+- [x-cmd](../../core/x-cmd/SKILL.md) — punct de intrare umbrella pentru env

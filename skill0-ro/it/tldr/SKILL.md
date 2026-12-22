@@ -62,4 +62,4 @@ Pornim de la esențial. Vom adăuga:
 ## Related
 
 - [git](../git/SKILL.md) — tldr pentru subcomenzile git uzuale
-- [install](../install/SKILL.md) — tldr pentru subcomenzile install
+- [install](../../core/install/SKILL.md) — tldr pentru subcomenzile install

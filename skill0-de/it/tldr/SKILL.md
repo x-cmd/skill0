@@ -62,4 +62,4 @@ Startet mit dem Wesentlichen. Hinzu kommen:
 ## Verwandt
 
 - [git](../git/SKILL.md) — tldr der häufig genutzten git-Unterbefehle
-- [install](../install/SKILL.md) — tldr der install-Unterbefehle
+- [install](../../core/install/SKILL.md) — tldr der install-Unterbefehle

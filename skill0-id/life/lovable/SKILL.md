@@ -86,5 +86,5 @@ Untuk masalah PWA, masalah sinkronisasi, dan lainnya, lihat [TROUBLESHOOTING.md]
 ## Terkait
 
 - [agent-browser](../../it/agent-browser/SKILL.md) — alur verifikasi
-- [prompt](../prompt/SKILL.md) — berkomunikasi dengan agent
-- [devloop](../devloop/SKILL.md) — proyek lovable mengikuti pola devloop
+- [prompt](../../core/prompt/SKILL.md) — berkomunikasi dengan agent
+- [devloop](../../core/devloop/SKILL.md) — proyek lovable mengikuti pola devloop

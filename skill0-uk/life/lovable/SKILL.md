@@ -86,5 +86,5 @@ agent-browser --session <proj>-mobile snapshot -i
 ## Related
 
 - [agent-browser](../../it/agent-browser/SKILL.md) — процес перевірки
-- [prompt](../prompt/SKILL.md) — комунікація з agent'ом
-- [devloop](../devloop/SKILL.md) — lovable-проєкти мають форму devloop
+- [prompt](../../core/prompt/SKILL.md) — комунікація з agent'ом
+- [devloop](../../core/devloop/SKILL.md) — lovable-проєкти мають форму devloop

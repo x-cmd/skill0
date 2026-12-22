@@ -18,12 +18,12 @@ Nomenclatura é **subjetiva + orientada a cenário**. Esta skill é um **framewo
 
 ```
 ┌─────────────────────────────────────────────────────────┐
-│  1. INVESTIGUE o objetivo                                │
+│  1. INVESTIGUE o objetivo                               │
 │     O que está sendo nomeado? Que papel? Que conceito?  │
 └─────────────────────────────────────────────────────────┘
                           ↓
 ┌─────────────────────────────────────────────────────────┐
-│  2. naming.<user-task>.yml  (arquivo .rule)              │
+│  2. naming.<user-task>.yml  (arquivo .rule)             │
 │     - goal-*        (a tarefa de nomenclatura)          │
 │     - keyresult-*   (resultados verificáveis)           │
 │     - task-*        (restrições específicas da tarefa)  │
@@ -31,7 +31,7 @@ Nomenclatura é **subjetiva + orientada a cenário**. Esta skill é um **framewo
 │         prefer     (5 respostas de init-004)            │
 │         init_verdicts  (decisões de gate por candidato) │
 │         scores     (ancorado em D1-D7 por candidato)    │
-│         final      (escolha + reserva)                   │
+│         final      (escolha + reserva)                  │
 └─────────────────────────────────────────────────────────┘
                           ↓
 ┌─────────────────────────────────────────────────────────┐

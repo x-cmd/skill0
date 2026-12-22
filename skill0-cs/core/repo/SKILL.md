@@ -15,7 +15,7 @@ Všechny klony se sbíhají v `~/.x-repo/<provider>/<owner>/<name>`. Stejná ces
 
 - bare: `~/.x-repo/.bare/<provider>/<owner>/<name>.git`
 - výchozí wt: `~/.x-repo/<provider>/<owner>/<name>`
-- navržený wt: `~/.x-repo/<provider>/<owner>/<name>@<wtname>`
+- pojmenovaný wt: `~/.x-repo/<provider>/<owner>/<name>@<wtname>`
 
 `@<wtname>` — wtname je libovolný identifikátor tohoto workspace: název agenta/workera, název větve, tag, krátký SHA, id issue, volný řetězec. `/` ve wtname se kóduje jako `~`.
 
@@ -35,7 +35,7 @@ x repo which <id>[@<wtname>]     # přeložit id na absolutní cestu
 
 ## Nedělejte
 
-- `rm -rf` u navrženého worktree. Zanechá zastaralé záznamy v registru `worktrees/` bare repo. Použij `x repo wt rm`. Musíš-li přesto, následně spusť `git -C <bare> worktree prune`.
+- `rm -rf` u pojmenovaného worktree. Zanechá zastaralé záznamy v registru `worktrees/` bare repo. Použij `x repo wt rm`. Musíš-li přesto, následně spusť `git -C <bare> worktree prune`.
 
 ## Související
 

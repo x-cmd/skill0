@@ -62,4 +62,4 @@ tldr tar
 ## Related
 
 - [git](../git/SKILL.md) — git 子命令常用 tldr
-- [install](../install/SKILL.md) — install 子命令 tldr
+- [install](../../core/install/SKILL.md) — install 子命令 tldr

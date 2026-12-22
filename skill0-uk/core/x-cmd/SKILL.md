@@ -120,5 +120,5 @@ x pixi search yml
 ## Related
 
 - [install](../install/SKILL.md) — install є одним із каналів x-cmd
-- [env](../env/SKILL.md) — env є іншим каналом x-cmd
+- [env](../../it/env/SKILL.md) — env є іншим каналом x-cmd
 - [agent-browser](../../it/agent-browser/SKILL.md) — agent-browser є іншим каналом x-cmd

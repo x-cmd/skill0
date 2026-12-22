@@ -83,7 +83,7 @@ Reúne dois tipos: **ligações raiz** (pontos de entrada como `llms.txt`, índi
 - **Os subficheiros (CLEANUP.md, references/*)** podem ser mais longos do que o SKILL.md, mas as primeiras 20 linhas continuam a suportar a carga (a mesma pirâmide).
 - **TENS DE** criar, no SKILL.md principal, uma ligação para cada subficheiro (a ligação descendente é obrigatória). A ligação de um subficheiro de volta ao SKILL.md principal é **opcional** — os ficheiros de usecase referem implicitamente o principal através do seu caminho. Imposto por `sw-1000-no-orphan-docs` em [skill0-writer.rule.yml](skill0-writer.rule.yml).
 - **Especulação** — enuncia factos testados ou assinala como “não testado”.
-- **Emojis**, a menos que o tema da skill os exija.
+- Evita **emojis**, a menos que o tema da skill os exija.
 
 ## Relacionados
 

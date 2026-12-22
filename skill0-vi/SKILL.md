@@ -13,7 +13,7 @@ LLM liên tục hấp thụ kiến thức thường; việc của skill0 là mã
 
 ## Các sub-skill tạo thành một đồ thị có hướng trên 4 bucket
 
-Các bucket: `core/`, `data/`, `it/`, `life/`. Đường dẫn: `<bucket>/<slug>/SKILL.md`. Danh mục máy đọc được (name + description) nằm ở [index.tsv](index.tsv). Trước đây có một tài liệu đặt ở đây với vai trò hướng dẫn tương tác cho manager/lifestyle; nó đã được chuyển sang [.x-cmd/todo/ai-human-interaction-guide.md](../../.x-cmd/todo/ai-human-interaction-guide.md) vì không thuộc đồ thị skill0.
+Các bucket: `core/`, `data/`, `it/`, `life/`. Đường dẫn: `<bucket>/<slug>/SKILL.md`. Danh mục máy đọc được (name + description) nằm ở [index.tsv](index.tsv). Trước đây có một tài liệu đặt ở đây với vai trò hướng dẫn tương tác cho manager/lifestyle; nó đã được chuyển sang `.x-cmd/todo/ai-human-interaction-guide.md` vì không thuộc đồ thị skill0.
 
 ## Goal → keyresults → x-rule là quy trình OKR
 

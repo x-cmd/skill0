@@ -82,7 +82,7 @@ Collect two types: **root links** (entry points like `llms.txt`, docs index) and
 - **Sub-files (CLEANUP.md, references/*)** can be longer than SKILL.md but first 20 lines still carry the load (same pyramid).
 - **MUST** link to every sub-file from its parent SKILL.md (forward link required). Back-link to parent SKILL.md from a sub-file is **optional** — usecase files reference the parent implicitly by their path. Enforced by `sw-1000-no-orphan-docs` in [skill0-writer.rule.yml](skill0-writer.rule.yml).
 - **Speculation** — state tested facts, or label "untested".
-- **Emojis** unless the skill topic requires them.
+- Avoid **emojis** unless the skill topic requires them.
 
 ## Related
 

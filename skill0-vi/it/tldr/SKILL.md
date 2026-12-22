@@ -62,4 +62,4 @@ Bắt đầu từ phần cốt lõi. Sẽ bổ sung:
 ## Related
 
 - [git](../git/SKILL.md) — tldr cho các lệnh con git thường dùng
-- [install](../install/SKILL.md) — tldr cho các lệnh con install
+- [install](../../core/install/SKILL.md) — tldr cho các lệnh con install

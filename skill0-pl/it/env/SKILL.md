@@ -67,5 +67,5 @@ Zaczyna od podstaw. Planowane dodatki:
 
 ## Powiązane
 
-- [install](../install/SKILL.md) — x env use to jeden z kanałów install
-- [x-cmd](../x-cmd/SKILL.md) — nadrzędny punkt wejścia dla env
+- [install](../../core/install/SKILL.md) — x env use to jeden z kanałów install
+- [x-cmd](../../core/x-cmd/SKILL.md) — nadrzędny punkt wejścia dla env

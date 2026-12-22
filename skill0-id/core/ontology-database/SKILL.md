@@ -87,7 +87,7 @@ Direktif: `type:Name:{required|forbidden|enum|datetime|ref}:...`, `relation:Rel:
 
 - `x ondb --help` — referensi CLI
 - `x ondb libpath {awk,py,js}` — path library untuk query kustom
-- [ondb SKILL.md](../../../ondb/SKILL.md) — dokumentasi lengkap (skenario, integrasi, query kustom, konfigurasi WAL SQLite)
+- [ondb SKILL.md](https://github.com/x-cmd/x-cmd/blob/X/mod/ondb/SKILL.md) — dokumentasi lengkap (skenario, integrasi, query kustom, konfigurasi WAL SQLite)
 
 ## Terkait
 

@@ -59,4 +59,4 @@ x-cmd'yi kurduktan sonra tüm seçenekler için `x git --help`.
 
 ## İlgili
 
-- [repo](../repo/SKILL.md) — repoları `x repo` ile keşfet/yönet
+- [repo](../../core/repo/SKILL.md) — repoları `x repo` ile keşfet/yönet

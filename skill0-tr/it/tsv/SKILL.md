@@ -57,4 +57,4 @@ Temel olanlarla başlıyor. Eklenecekler:
 ## İlgili
 
 - [csv](../csv/SKILL.md) — kardeş sütunlu biçim aracı (CSV)
-- [ontology-database](../ontology-database/SKILL.md) — ondb günlüğü TSV'dir
+- [ontology-database](../../core/ontology-database/SKILL.md) — ondb günlüğü TSV'dir

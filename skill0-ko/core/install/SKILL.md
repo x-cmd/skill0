@@ -77,4 +77,4 @@ x apt mirror set tuna     # Debian / Ubuntu 에도 같은 형태 (dnf, pacman �
 
 - [x-cmd](../x-cmd/SKILL.md) — install 앞에서 총괄하는 우산 진입점
 - [agent-browser](../../it/agent-browser/SKILL.md) — 바이너리가 없으면 install이 agent-browser로 라우팅한다
-- [env](../env/SKILL.md) — install과 env는 x-channel 아키텍처를 공유한다
+- [env](../../it/env/SKILL.md) — install과 env는 x-channel 아키텍처를 공유한다

@@ -59,4 +59,4 @@ Bắt đầu với những nền tảng cơ bản của GitHub. Sẽ bổ sung t
 
 ## Liên quan
 
-- [repo](../repo/SKILL.md) — khám phá/quản lý repo qua x repo
+- [repo](../../core/repo/SKILL.md) — khám phá/quản lý repo qua x repo

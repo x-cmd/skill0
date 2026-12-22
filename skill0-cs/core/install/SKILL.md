@@ -77,4 +77,4 @@ Vyžaduje nainstalovaného cílového správce balíčků.
 
 - [x-cmd](../x-cmd/SKILL.md) — deštníkový vstupní bod, který představuje install
 - [agent-browser](../../it/agent-browser/SKILL.md) — install směřuje na agent-browser, když binárka neexistuje
-- [env](../env/SKILL.md) — install a env sdílejí architekturu x-kanálů
+- [env](../../it/env/SKILL.md) — install a env sdílejí architekturu x-kanálů

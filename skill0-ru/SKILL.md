@@ -13,7 +13,7 @@ LLM постоянно впитывает здравый смысл; работ�
 
 ## Поднавыки образуют ориентированный граф в 4 корзинах
 
-Корзины: `core/`, `data/`, `it/`, `life/`. Путь: `<bucket>/<slug>/SKILL.md`. Машиночитаемый каталог (имя + описание) лежит в [index.tsv](index.tsv). Раньше здесь жил один документ как руководство по взаимодействию manager/lifestyle; его перенесли в [.x-cmd/todo/ai-human-interaction-guide.md](../../.x-cmd/todo/ai-human-interaction-guide.md), поскольку он не часть графа skill0.
+Корзины: `core/`, `data/`, `it/`, `life/`. Путь: `<bucket>/<slug>/SKILL.md`. Машиночитаемый каталог (имя + описание) лежит в [index.tsv](index.tsv). Раньше здесь жил один документ как руководство по взаимодействию manager/lifestyle; его перенесли в `.x-cmd/todo/ai-human-interaction-guide.md`, поскольку он не часть графа skill0.
 
 ## Цель → keyresults → x-rule — это рабочий процесс OKR
 

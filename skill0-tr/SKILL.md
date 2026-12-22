@@ -13,7 +13,7 @@ LLM genel bilgiyi sürekli içine alır; skill0'ın işi konvansiyonları ve kay
 
 ## Alt yetenekler 4 bucket içinde yönlü bir grafik oluşturur
 
-Bucket'lar: `core/`, `data/`, `it/`, `life/`. Yol: `<bucket>/<slug>/SKILL.md`. Makine tarafından okunabilir katalog (name + description) [index.tsv](index.tsv) içinde. Burada daha önce bir yönetici/yaşam tarzı etkileşim rehberi olarak duran bir belge vardı; skill0 grafiğinin parçası olmadığı için [.x-cmd/todo/ai-human-interaction-guide.md](../../.x-cmd/todo/ai-human-interaction-guide.md) dosyasına taşındı.
+Bucket'lar: `core/`, `data/`, `it/`, `life/`. Yol: `<bucket>/<slug>/SKILL.md`. Makine tarafından okunabilir katalog (name + description) [index.tsv](index.tsv) içinde. Burada daha önce bir yönetici/yaşam tarzı etkileşim rehberi olarak duran bir belge vardı; skill0 grafiğinin parçası olmadığı için `.x-cmd/todo/ai-human-interaction-guide.md` dosyasına taşındı.
 
 ## Hedef → keyresults → x-rule, OKR iş akışıdır
 

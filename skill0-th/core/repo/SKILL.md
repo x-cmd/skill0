@@ -15,7 +15,7 @@ metadata:
 
 - bare: `~/.x-repo/.bare/<provider>/<owner>/<name>.git`
 - worktree ค่าเริ่มต้น: `~/.x-repo/<provider>/<owner>/<name>`
-- worktree ที่ออกแบบไว้: `~/.x-repo/<provider>/<owner>/<name>@<wtname>`
+- worktree ที่ตั้งชื่อไว้: `~/.x-repo/<provider>/<owner>/<name>@<wtname>`
 
 `@<wtname>` — wtname คือตัวระบุใด ๆ ของ workspace นี้ เช่น ชื่อ agent/worker ชื่อ branch แท็ก SHA สั้น ๆ id ของ issue หรือข้อความอิสระ ๆ ตัว `/` ใน wtname จะถูกเข้ารหัสเป็น `~`
 
@@ -35,7 +35,7 @@ x repo which <id>[@<wtname>]     # แปลง id เป็นเส้นท�
 
 ## อย่า
 
-- อย่า `rm -rf` worktree ที่ออกแบบไว้ มันจะทิ้งรายการค้างไว้ในรีจิสทรี `worktrees/` ของ bare ให้ใช้ `x repo wt rm` แทน ถ้าจำเป็นต้องทำเอง ให้รัน `git -C <bare> worktree prune` ต่อทีหลัง
+- อย่า `rm -rf` worktree ที่ตั้งชื่อไว้ มันจะทิ้งรายการค้างไว้ในรีจิสทรี `worktrees/` ของ bare ให้ใช้ `x repo wt rm` แทน ถ้าจำเป็นต้องทำเอง ให้รัน `git -C <bare> worktree prune` ต่อทีหลัง
 
 ## ที่เกี่ยวข้อง
 

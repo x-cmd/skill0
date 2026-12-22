@@ -67,5 +67,5 @@ Empezando por lo esencial. Se añadirá:
 
 ## Relacionadas
 
-- [install](../install/SKILL.md) — x env use es uno de los canales de install
-- [x-cmd](../x-cmd/SKILL.md) — punto de entrada paraguas de env
+- [install](../../core/install/SKILL.md) — x env use es uno de los canales de install
+- [x-cmd](../../core/x-cmd/SKILL.md) — punto de entrada paraguas de env

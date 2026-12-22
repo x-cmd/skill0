@@ -53,6 +53,6 @@ Dữ liệu sẽ tích tụ dần — xem [CLEANUP.md](CLEANUP.md) để biết 
 
 ## Liên quan
 
-- [install](../install/SKILL.md) — cài đặt/khởi chạy qua các kênh của x install
-- [devloop](../devloop/SKILL.md) — được dùng để đối chiếu hình ảnh trước/sau trong devloop
+- [install](../../core/install/SKILL.md) — cài đặt/khởi chạy qua các kênh của x install
+- [devloop](../../core/devloop/SKILL.md) — được dùng để đối chiếu hình ảnh trước/sau trong devloop
 - [lovable](../../life/lovable/SKILL.md) — lovable định tuyến việc kiểm chứng web qua agent-browser

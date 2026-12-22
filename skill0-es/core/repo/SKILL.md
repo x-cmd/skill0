@@ -15,7 +15,7 @@ Todos los clones convergen en `~/.x-repo/<provider>/<owner>/<name>`. La misma ru
 
 - bare: `~/.x-repo/.bare/<provider>/<owner>/<name>.git`
 - wt por defecto: `~/.x-repo/<provider>/<owner>/<name>`
-- wt diseñado: `~/.x-repo/<provider>/<owner>/<name>@<wtname>`
+- wt con nombre: `~/.x-repo/<provider>/<owner>/<name>@<wtname>`
 
 `@<wtname>` — wtname es cualquier identificador de este espacio de trabajo: nombre de agente/trabajador, nombre de rama, tag, SHA corto, id de incidencia, cadena libre. El `/` en wtname se codifica como `~`.
 
@@ -35,7 +35,7 @@ x repo which <id>[@<wtname>]     # resolver id a ruta absoluta
 
 ## No hagas
 
-- `rm -rf` de un worktree diseñado. Deja entradas obsoletas en el registro `worktrees/` del bare. Usa `x repo wt rm`. Si es imprescindible, ejecuta `git -C <bare> worktree prune` después.
+- `rm -rf` de un worktree con nombre. Deja entradas obsoletas en el registro `worktrees/` del bare. Usa `x repo wt rm`. Si es imprescindible, ejecuta `git -C <bare> worktree prune` después.
 
 ## Relacionadas
 

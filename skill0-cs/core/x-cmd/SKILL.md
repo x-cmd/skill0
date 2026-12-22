@@ -120,5 +120,5 @@ Vstupní bod pro AI agenty.
 ## Související
 
 - [install](../install/SKILL.md) — install je jeden z kanálů x-cmd
-- [env](../env/SKILL.md) — env je další kanál x-cmd
+- [env](../../it/env/SKILL.md) — env je další kanál x-cmd
 - [agent-browser](../../it/agent-browser/SKILL.md) — agent-browser je další kanál x-cmd

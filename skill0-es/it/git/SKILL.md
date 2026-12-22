@@ -59,4 +59,4 @@ Empezando por lo esencial de GitHub. Se añadirá:
 
 ## Relacionadas
 
-- [repo](../repo/SKILL.md) — descubre/gestiona repos vía x repo
+- [repo](../../core/repo/SKILL.md) — descubre/gestiona repos vía x repo

@@ -78,4 +78,4 @@ x apt mirror set tuna     # те саме на Debian / Ubuntu (також dnf, 
 
 - [x-cmd](../x-cmd/SKILL.md) — umbrella-вхід, який стоїть перед install
 - [agent-browser](../../it/agent-browser/SKILL.md) — install перенаправляє до agent-browser, коли немає бінарника
-- [env](../env/SKILL.md) — install і env мають спільну архітектуру x-каналів
+- [env](../../it/env/SKILL.md) — install і env мають спільну архітектуру x-каналів

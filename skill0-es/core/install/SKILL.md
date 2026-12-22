@@ -77,4 +77,4 @@ Requiere que el gestor de paquetes de destino esté instalado.
 
 - [x-cmd](../x-cmd/SKILL.md) — entrada paraguas que da frente a install
 - [agent-browser](../../it/agent-browser/SKILL.md) — install recurre a agent-browser cuando no existe binario
-- [env](../env/SKILL.md) — install y env comparten la arquitectura de canales de x
+- [env](../../it/env/SKILL.md) — install y env comparten la arquitectura de canales de x

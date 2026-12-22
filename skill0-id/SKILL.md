@@ -13,7 +13,7 @@ LLM menyerap pengetahuan umum terus-menerus; tugas skill0 adalah mengodekan konv
 
 ## Sub-skill membentuk graf berarah di 4 bucket
 
-Bucket: `core/`, `data/`, `it/`, `life/`. Path: `<bucket>/<slug>/SKILL.md`. Katalog yang bisa dibaca mesin (name + description) ada di [index.tsv](index.tsv).Dulu ada satu dokumen yang berada di sini sebagai panduan interaksi manager/lifestyle; dokumen itu dipindahkan ke [.x-cmd/todo/ai-human-interaction-guide.md](../../.x-cmd/todo/ai-human-interaction-guide.md) karena bukan bagian dari graf skill0.
+Bucket: `core/`, `data/`, `it/`, `life/`. Path: `<bucket>/<slug>/SKILL.md`. Katalog yang bisa dibaca mesin (name + description) ada di [index.tsv](index.tsv).Dulu ada satu dokumen yang berada di sini sebagai panduan interaksi manager/lifestyle; dokumen itu dipindahkan ke `.x-cmd/todo/ai-human-interaction-guide.md` karena bukan bagian dari graf skill0.
 
 ## Tujuan → keyresults → x-rule adalah alur kerja OKR
 

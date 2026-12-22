@@ -59,4 +59,4 @@ Mulai dari dasar-dasar GitHub. Akan ditambahkan:
 
 ## Terkait
 
-- [repo](../repo/SKILL.md) — temukan/kelola repo lewat x repo
+- [repo](../../core/repo/SKILL.md) — temukan/kelola repo lewat x repo

@@ -77,4 +77,4 @@ Wymaga zainstalowania docelowego menedżera pakietów.
 
 - [x-cmd](../x-cmd/SKILL.md) — nadrzędne wejście, które stoi przed install
 - [agent-browser](../../it/agent-browser/SKILL.md) — install kieruje do agent-browser, gdy nie ma binarki
-- [env](../env/SKILL.md) — install i env dzielą architekturę kanałów x
+- [env](../../it/env/SKILL.md) — install i env dzielą architekturę kanałów x

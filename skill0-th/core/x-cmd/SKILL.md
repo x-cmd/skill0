@@ -120,5 +120,5 @@ x pixi search yml
 ## ที่เกี่ยวข้อง
 
 - [install](../install/SKILL.md) — install เป็นหนึ่งในช่องทางของ x-cmd
-- [env](../env/SKILL.md) — env เป็นอีกช่องทางหนึ่งของ x-cmd
+- [env](../../it/env/SKILL.md) — env เป็นอีกช่องทางหนึ่งของ x-cmd
 - [agent-browser](../../it/agent-browser/SKILL.md) — agent-browser เป็นอีกช่องทางหนึ่งของ x-cmd

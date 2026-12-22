@@ -79,7 +79,7 @@ skill は解法アプローチ、規約、出力形状、ソースポインタ�
 - **サブファイル（CLEANUP.md、references/\*）** は SKILL.md より長くてもよいが、最初の 20 行が依然として主戦力だ（同じピラミッド）。
 - 親 SKILL.md からすべてのサブファイルへのリンクは **MUST**（前方リンク必須）。サブファイルから親 SKILL.md へのバックリンクは **任意** — usecase ファイルはパスにより親を暗黙に参照する。[skill0-writer.rule.yml](skill0-writer.rule.yml) の `sw-1000-no-orphan-docs` で強制される。
 - **推測** — テスト済みの事実を書くか、「untested」とラベルする。
-- **絵文字** — skill のトピックが要求する場合を除く。
+- **絵文字** — skill のトピックが要求する場合を除き、使わない。
 
 ## Related
 

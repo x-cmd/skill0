@@ -28,7 +28,7 @@ Output：`target, total, rank, block, reason, <dim> (X%), evidence`。Total 0–
 更多示例：[EXAMPLE.md](EXAMPLE.md)。
 ## Two-file model
 - `*.score.yml` — 可复用标准：维度、factor、描述
-- `**.score.tsv` — 目标 + 分数 + 证据；第 1 列 = 目标名
+- `*.score.tsv` — 目标 + 分数 + 证据；第 1 列 = 目标名
 `x score compute <yml> <tsv>` 与 `python compute.py` 等价。
 ## Application scenarios
 1. **给 agent 一个决策工作流。** score.yml 把 agent 锚定在结构化流程 —— agent 跟随标准，而不是上一条消息的情绪。

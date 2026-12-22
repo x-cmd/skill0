@@ -13,7 +13,7 @@ LLM-ul absoarbe continuu bunul-simț; jobul lui skill0 este să codifice conven�
 
 ## Sub-skill-urile formează un graf orientat în 4 bucket-uri
 
-Bucket-uri: `core/`, `data/`, `it/`, `life/`. Cale: `<bucket>/<slug>/SKILL.md`. Catalogul lizibil de mașină (name + description) se află în [index.tsv](index.tsv). Un document care stătea aici ca ghid de interacțiune manager/lifestyle a fost mutat în [.x-cmd/todo/ai-human-interaction-guide.md](../../.x-cmd/todo/ai-human-interaction-guide.md), pentru că nu face parte din graful skill0.
+Bucket-uri: `core/`, `data/`, `it/`, `life/`. Cale: `<bucket>/<slug>/SKILL.md`. Catalogul lizibil de mașină (name + description) se află în [index.tsv](index.tsv). Un document care stătea aici ca ghid de interacțiune manager/lifestyle a fost mutat în `.x-cmd/todo/ai-human-interaction-guide.md`, pentru că nu face parte din graful skill0.
 
 ## Obiectiv → keyresults → x-rule este fluxul OKR
 

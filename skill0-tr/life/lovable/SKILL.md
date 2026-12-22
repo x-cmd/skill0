@@ -86,5 +86,5 @@ PWA sorunları, senkronizasyon problemleri ve daha fazlası için [TROUBLESHOOTI
 ## İlgili
 
 - [agent-browser](../../it/agent-browser/SKILL.md) — doğrulama akışı
-- [prompt](../prompt/SKILL.md) — agent ile iletişim kurma
-- [devloop](../devloop/SKILL.md) — lovable projeleri devloop biçimini izler
+- [prompt](../../core/prompt/SKILL.md) — agent ile iletişim kurma
+- [devloop](../../core/devloop/SKILL.md) — lovable projeleri devloop biçimini izler

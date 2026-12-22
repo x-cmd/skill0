@@ -57,4 +57,4 @@ Bắt đầu từ phần cốt lõi. Sẽ bổ sung:
 ## Related
 
 - [csv](../csv/SKILL.md) — công cụ định dạng cột tương đồng (CSV)
-- [ontology-database](../ontology-database/SKILL.md) — nhật ký ondb ở dạng TSV
+- [ontology-database](../../core/ontology-database/SKILL.md) — nhật ký ondb ở dạng TSV

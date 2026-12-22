@@ -57,4 +57,4 @@ awk -F'\t' '$3 > 100 {print}' data.tsv
 ## Related
 
 - [csv](../csv/SKILL.md) — 같은 열 형식 도구 (CSV)
-- [ontology-database](../ontology-database/SKILL.md) — ondb 로그가 곧 TSV
+- [ontology-database](../../core/ontology-database/SKILL.md) — ondb 로그가 곧 TSV

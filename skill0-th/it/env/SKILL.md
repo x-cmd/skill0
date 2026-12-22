@@ -67,5 +67,5 @@ x env try python3 script.py
 
 ## ที่เกี่ยวข้อง
 
-- [install](../install/SKILL.md) — `x env use` เป็นหนึ่งในช่องทางของ install
-- [x-cmd](../x-cmd/SKILL.md) — จุดเข้าหลักของ env
+- [install](../../core/install/SKILL.md) — `x env use` เป็นหนึ่งในช่องทางของ install
+- [x-cmd](../../core/x-cmd/SKILL.md) — จุดเข้าหลักของ env

@@ -15,7 +15,7 @@ Wszystkie klony zbiegają się w `~/.x-repo/<provider>/<owner>/<name>`. Ta sama 
 
 - bare: `~/.x-repo/.bare/<provider>/<owner>/<name>.git`
 - domyślne wt: `~/.x-repo/<provider>/<owner>/<name>`
-- zaprojektowane wt: `~/.x-repo/<provider>/<owner>/<name>@<wtname>`
+- nazwane wt: `~/.x-repo/<provider>/<owner>/<name>@<wtname>`
 
 `@<wtname>` — wtname to dowolny identyfikator tej przestrzeni roboczej: nazwa agenta/workera, nazwa gałęzi, tag, krótki SHA, identyfikator issue, dowolny ciąg znaków. `/` w wtname jest kodowane jako `~`.
 
@@ -35,7 +35,7 @@ x repo which <id>[@<wtname>]     # rozwiąż id do ścieżki bezwzględnej
 
 ## Nie rób
 
-- `rm -rf` na zaprojektowanym drzewie roboczym. Zostawia nieaktualne wpisy w rejestrze `worktrees/` repozytorium bare. Użyj `x repo wt rm`. Jeśli musisz, uruchom potem `git -C <bare> worktree prune`.
+- `rm -rf` na nazwanym drzewie roboczym. Zostawia nieaktualne wpisy w rejestrze `worktrees/` repozytorium bare. Użyj `x repo wt rm`. Jeśli musisz, uruchom potem `git -C <bare> worktree prune`.
 
 ## Powiązane
 

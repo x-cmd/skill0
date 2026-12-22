@@ -62,4 +62,4 @@ Começando pelo essencial. Vamos adicionar:
 ## Relacionados
 
 - [git](../git/SKILL.md) — tldr dos subcomandos do git mais usados
-- [install](../install/SKILL.md) — tldr dos subcomandos do install
+- [install](../../core/install/SKILL.md) — tldr dos subcomandos do install

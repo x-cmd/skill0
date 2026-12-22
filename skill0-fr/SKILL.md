@@ -13,7 +13,7 @@ Le LLM absorbe le bon sens en continu ; le job de skill0 est d'encoder des conve
 
 ## Les sous-skills forment un graphe dirigé à travers 4 buckets
 
-Buckets : `core/`, `data/`, `it/`, `life/`. Chemin : `<bucket>/<slug>/SKILL.md`. Le catalogue machine-readable (name + description) est à [index.tsv](index.tsv). Un doc vivait ici comme guide d'interaction manager/lifestyle ; il a été déplacé vers [.x-cmd/todo/ai-human-interaction-guide.md](../../.x-cmd/todo/ai-human-interaction-guide.md) car il ne fait pas partie du graphe skill0.
+Buckets : `core/`, `data/`, `it/`, `life/`. Chemin : `<bucket>/<slug>/SKILL.md`. Le catalogue machine-readable (name + description) est à [index.tsv](index.tsv). Un doc vivait ici comme guide d'interaction manager/lifestyle ; il a été déplacé vers `.x-cmd/todo/ai-human-interaction-guide.md` car il ne fait pas partie du graphe skill0.
 
 ## Goal → keyresults → x-rule est le workflow OKR
 

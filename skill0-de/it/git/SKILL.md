@@ -59,4 +59,4 @@ Startet mit den GitHub-Grundlagen. Hinzu kommen:
 
 ## Verwandt
 
-- [repo](../repo/SKILL.md) — Repos über x repo entdecken/verwalten
+- [repo](../../core/repo/SKILL.md) — Repos über x repo entdecken/verwalten

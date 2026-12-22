@@ -87,7 +87,7 @@ x ondb validate                          # 檢查 required、enum、懸空引用
 
 - `x ondb --help` — CLI 參考
 - `x ondb libpath {awk,py,js}` — 自定義查詢的庫路徑
-- [ondb SKILL.md](../../../ondb/SKILL.md) — 完整文檔（場景、集成、自定義查詢、SQLite WAL 配置）
+- [ondb SKILL.md](https://github.com/x-cmd/x-cmd/blob/X/mod/ondb/SKILL.md) — 完整文檔（場景、集成、自定義查詢、SQLite WAL 配置）
 
 ## Related
 

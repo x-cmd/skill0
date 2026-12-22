@@ -36,4 +36,4 @@ x ccal datadir
 
 Notice: the data source is https://codeberg.org/x-cmd/ccal-data/releases/download/latest/ccal-data.tar.xz
 
-To save space, `x ccal` navigate the tar.xz using command tar without decompression. 我们鼓励这种方法，但如果需要更自由的处理，你可以按需解压。
+To save space, `x ccal` navigates the tar.xz with the tar command, without decompressing it. We recommend this approach, but you can decompress it if you need more freedom in processing.

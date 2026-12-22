@@ -86,5 +86,5 @@ agent-browser --session <proj>-mobile snapshot -i
 ## Связанные материалы
 
 - [agent-browser](../../it/agent-browser/SKILL.md) — поток проверки
-- [prompt](../prompt/SKILL.md) — взаимодействие с агентом
-- [devloop](../devloop/SKILL.md) — проекты Lovable следуют форме devloop
+- [prompt](../../core/prompt/SKILL.md) — взаимодействие с агентом
+- [devloop](../../core/devloop/SKILL.md) — проекты Lovable следуют форме devloop

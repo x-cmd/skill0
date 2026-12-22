@@ -67,5 +67,5 @@ Dopo aver installato x-cmd, `x env --help` per tutte le opzioni.
 
 ## Related
 
-- [install](../install/SKILL.md) — x env use è uno dei canali di install
-- [x-cmd](../x-cmd/SKILL.md) — punto d'ingresso ombrello per env
+- [install](../../core/install/SKILL.md) — x env use è uno dei canali di install
+- [x-cmd](../../core/x-cmd/SKILL.md) — punto d'ingresso ombrello per env

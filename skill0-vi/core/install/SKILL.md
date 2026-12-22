@@ -77,4 +77,4 @@ Yêu cầu trình quản lý gói đích đã được cài đặt.
 
 - [x-cmd](../x-cmd/SKILL.md) — mục lục bao trùm dẫn tới install
 - [agent-browser](../../it/agent-browser/SKILL.md) — install chuyển hướng tới agent-browser khi không có binary nào tồn tại
-- [env](../env/SKILL.md) — install và env dùng chung kiến trúc x-channel
+- [env](../../it/env/SKILL.md) — install và env dùng chung kiến trúc x-channel

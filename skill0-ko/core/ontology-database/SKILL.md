@@ -87,7 +87,7 @@ x ondb validate                          # required, enum, 끊어진 참조, car
 
 - `x ondb --help` — CLI 레퍼런스
 - `x ondb libpath {awk,py,js}` — 커스텀 쿼리를 위한 라이브러리 경로
-- [ondb SKILL.md](../../../ondb/SKILL.md) — 전체 문서 (시나리오, 통합, 커스텀 쿼리, SQLite WAL 설정)
+- [ondb SKILL.md](https://github.com/x-cmd/x-cmd/blob/X/mod/ondb/SKILL.md) — 전체 문서 (시나리오, 통합, 커스텀 쿼리, SQLite WAL 설정)
 
 ## Related
 

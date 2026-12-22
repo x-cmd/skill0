@@ -57,4 +57,4 @@ awk -F'\t' '$3 > 100 {print}' data.tsv
 ## ที่เกี่ยวข้อง
 
 - [csv](../csv/SKILL.md) — เครื่องมือรูปแบบคอลัมน์คู่กัน (CSV)
-- [ontology-database](../ontology-database/SKILL.md) — บันทึกของ ondb เป็น TSV
+- [ontology-database](../../core/ontology-database/SKILL.md) — บันทึกของ ondb เป็น TSV

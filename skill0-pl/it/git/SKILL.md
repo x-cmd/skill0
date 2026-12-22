@@ -59,4 +59,4 @@ Zaczyna od podstaw GitHuba. Planowane dodatki:
 
 ## Powiązane
 
-- [repo](../repo/SKILL.md) — wykrywaj i zarządzaj repozytoriami przez x repo
+- [repo](../../core/repo/SKILL.md) — wykrywaj i zarządzaj repozytoriami przez x repo

@@ -87,7 +87,7 @@ Directives : `type:Name:{required|forbidden|enum|datetime|ref}:...`, `relation:R
 
 - `x ondb --help` — référence CLI
 - `x ondb libpath {awk,py,js}` — chemins de librairies pour requêtes personnalisées
-- [ondb SKILL.md](../../../ondb/SKILL.md) — doc complète (scénarios, intégration, requêtes personnalisées, config SQLite WAL)
+- [ondb SKILL.md](https://github.com/x-cmd/x-cmd/blob/X/mod/ondb/SKILL.md) — doc complète (scénarios, intégration, requêtes personnalisées, config SQLite WAL)
 
 ## Related
 

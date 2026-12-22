@@ -53,6 +53,6 @@ Datele se acumulează — vezi [CLEANUP.md](CLEANUP.md) pentru curățarea perio
 
 ## Related
 
-- [install](../install/SKILL.md) — instalare/lansare prin canalele x install
-- [devloop](../devloop/SKILL.md) — folosit pentru verificarea vizuală înainte/după în devloop
+- [install](../../core/install/SKILL.md) — instalare/lansare prin canalele x install
+- [devloop](../../core/devloop/SKILL.md) — folosit pentru verificarea vizuală înainte/după în devloop
 - [lovable](../../life/lovable/SKILL.md) — lovable rutează verificarea web prin agent-browser

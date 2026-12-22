@@ -29,7 +29,7 @@ Výstup: `target, total, rank, block, reason, <dim> (X%), evidence`. Total 0–1
 Další příklady: [EXAMPLE.md](EXAMPLE.md).
 ## Model se dvěma soubory
 - `*.score.yml` — znovuvyužitelný standard: dimenze, faktory, popisy
-- `**.score.tsv` — Cíle + skóre + důkazy; sloupec 1 = název cíle
+- `*.score.tsv` — Cíle + skóre + důkazy; sloupec 1 = název cíle
 `x score compute <yml> <tsv>` je totéž jako `python compute.py`.
 ## Scénáře použití
 1. **Dává agentům rozhodovací workflow.** score.yml kotví agenta ke strukturovanému procesu — agent následuje standard, ne náladu poslední zprávy.

@@ -59,4 +59,4 @@ x git hook
 
 ## ที่เกี่ยวข้อง
 
-- [repo](../repo/SKILL.md) — ค้นพบ/จัดการ repo ผ่าน x repo
+- [repo](../../core/repo/SKILL.md) — ค้นพบ/จัดการ repo ผ่าน x repo

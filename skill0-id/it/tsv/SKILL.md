@@ -57,4 +57,4 @@ Mulai dari yang paling dasar. Akan ditambahkan:
 ## Terkait
 
 - [csv](../csv/SKILL.md) — tool format kolom sekelasnya (CSV)
-- [ontology-database](../ontology-database/SKILL.md) — log ondb berupa TSV
+- [ontology-database](../../core/ontology-database/SKILL.md) — log ondb berupa TSV

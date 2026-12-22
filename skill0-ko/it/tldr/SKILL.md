@@ -62,4 +62,4 @@ tldr tar
 ## Related
 
 - [git](../git/SKILL.md) — 자주 쓰는 git 서브명령 tldr
-- [install](../install/SKILL.md) — install 서브명령 tldr
+- [install](../../core/install/SKILL.md) — install 서브명령 tldr

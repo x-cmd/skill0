@@ -15,7 +15,7 @@ Tüm klonlar `~/.x-repo/<provider>/<owner>/<name>` altında birleşir. Her agent
 
 - bare: `~/.x-repo/.bare/<provider>/<owner>/<name>.git`
 - varsayılan wt: `~/.x-repo/<provider>/<owner>/<name>`
-- tasarlanmış wt: `~/.x-repo/<provider>/<owner>/<name>@<wtname>`
+- adlandırılmış wt: `~/.x-repo/<provider>/<owner>/<name>@<wtname>`
 
 `@<wtname>` — wtname bu çalışma alanına ait herhangi bir tanımlayıcı olabilir: agent/worker adı, branch adı, tag, kısa SHA, issue id, serbest metin. wtname içindeki `/` karakteri `~` olarak kodlanır.
 
@@ -35,7 +35,7 @@ x repo which <id>[@<wtname>]     # id'yi mutlak yola çöz
 
 ## Yapma
 
-- Tasararlanmış bir worktree'ye `rm -rf` uygulama. Bare'ın `worktrees/` kaydında bayat girdiler bırakır. `x repo wt rm` kullan. Zorunda kalırsan ardından `git -C <bare> worktree prune` çalıştır.
+- Adlandırılmış bir worktree'ye `rm -rf` uygulama. Bare'ın `worktrees/` kaydında bayat girdiler bırakır. `x repo wt rm` kullan. Zorunda kalırsan ardından `git -C <bare> worktree prune` çalıştır.
 
 ## İlgili
 

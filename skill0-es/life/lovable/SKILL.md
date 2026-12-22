@@ -86,5 +86,5 @@ Para problemas de PWA, problemas de sincronización y más, consulta [TROUBLESHO
 ## Relacionadas
 
 - [agent-browser](../../it/agent-browser/SKILL.md) — flujo de verificación
-- [prompt](../prompt/SKILL.md) — comunicarse con el agente
-- [devloop](../devloop/SKILL.md) — los proyectos de lovable siguen la forma de devloop
+- [prompt](../../core/prompt/SKILL.md) — comunicarse con el agente
+- [devloop](../../core/devloop/SKILL.md) — los proyectos de lovable siguen la forma de devloop

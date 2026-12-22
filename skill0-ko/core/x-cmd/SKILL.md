@@ -120,5 +120,5 @@ AI 에이전트를 위한 진입점.
 ## Related
 
 - [install](../install/SKILL.md) — install 은 x-cmd 의 채널 중 하나
-- [env](../env/SKILL.md) — env 는 또 다른 x-cmd 채널
+- [env](../../it/env/SKILL.md) — env 는 또 다른 x-cmd 채널
 - [agent-browser](../../it/agent-browser/SKILL.md) — agent-browser 도 또 다른 x-cmd 채널

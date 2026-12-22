@@ -67,5 +67,5 @@ Mulai dari yang paling dasar. Akan ditambahkan:
 
 ## Terkait
 
-- [install](../install/SKILL.md) — x env use adalah salah satu kanal install
-- [x-cmd](../x-cmd/SKILL.md) — titik masuk utama untuk env
+- [install](../../core/install/SKILL.md) — x env use adalah salah satu kanal install
+- [x-cmd](../../core/x-cmd/SKILL.md) — titik masuk utama untuk env

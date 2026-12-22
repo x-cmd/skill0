@@ -67,5 +67,5 @@ x-cmd'yi kurduktan sonra tüm seçenekler için `x env --help`.
 
 ## İlgili
 
-- [install](../install/SKILL.md) — `x env use`, install'ın kanallarından biri
-- [x-cmd](../x-cmd/SKILL.md) — env için şemsiye giriş noktası
+- [install](../../core/install/SKILL.md) — `x env use`, install'ın kanallarından biri
+- [x-cmd](../../core/x-cmd/SKILL.md) — env için şemsiye giriş noktası

@@ -67,5 +67,5 @@ Commence avec l'essentiel. Ajoutera :
 
 ## Related
 
-- [install](../install/SKILL.md) — `x env use` est un des canaux d'install
-- [x-cmd](../x-cmd/SKILL.md) — point d'entrée parapluie pour env
+- [install](../../core/install/SKILL.md) — `x env use` est un des canaux d'install
+- [x-cmd](../../core/x-cmd/SKILL.md) — point d'entrée parapluie pour env

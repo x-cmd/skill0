@@ -67,5 +67,5 @@ x env try python3 script.py
 
 ## Связанное
 
-- [install](../install/SKILL.md) — x env use — один из каналов install
-- [x-cmd](../x-cmd/SKILL.md) — umbrella-точка входа для env
+- [install](../../core/install/SKILL.md) — x env use — один из каналов install
+- [x-cmd](../../core/x-cmd/SKILL.md) — umbrella-точка входа для env

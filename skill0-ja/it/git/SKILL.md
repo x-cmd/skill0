@@ -59,4 +59,4 @@ x-cmd をインストールしたら `x git --help` ですべてのオプショ�
 
 ## Related
 
-- [repo](../repo/SKILL.md) — x repo で repo を発見 / 管理する
+- [repo](../../core/repo/SKILL.md) — x repo で repo を発見 / 管理する

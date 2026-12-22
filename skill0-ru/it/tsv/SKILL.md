@@ -57,4 +57,4 @@ awk -F'\t' '$3 > 100 {print}' data.tsv
 ## Связанное
 
 - [csv](../csv/SKILL.md) — родственный инструмент столбцового формата (CSV)
-- [ontology-database](../ontology-database/SKILL.md) — лог ondb хранится в TSV
+- [ontology-database](../../core/ontology-database/SKILL.md) — лог ondb хранится в TSV

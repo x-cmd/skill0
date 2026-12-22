@@ -83,7 +83,7 @@ Colete dois tipos: **links raiz** (pontos de entrada como `llms.txt`, índice de
 - **Subarquivos (CLEANUP.md, references/*)** podem ser mais longos que o SKILL.md, mas as primeiras 20 linhas ainda carregam o peso (mesma pirâmide).
 - **DEVE** linkar todo subarquivo a partir do seu SKILL.md pai (link forward obrigatório). O link de volta para o SKILL.md pai a partir de um subarquivo é **opcional** — arquivos de usecase referenciam o pai implicitamente pelo caminho. Imposto por `sw-1000-no-orphan-docs` em [skill0-writer.rule.yml](skill0-writer.rule.yml).
 - **Especulação** — enuncie fatos testados, ou rotule como "não testado".
-- **Emojis**, a menos que o tópico da skill exija.
+- Evite **emojis**, a menos que o tópico da skill exija.
 
 ## Relacionados
 

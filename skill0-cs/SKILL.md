@@ -13,7 +13,7 @@ LLM průběžně absorbuje obecné znalosti; úkolem skill0 je zakódovat konven
 
 ## Dílčí skilly tvoří orientovaný graf ve 4 bucketech
 
-Buckety: `core/`, `data/`, `it/`, `life/`. Cesta: `<bucket>/<slug>/SKILL.md`. Strojově čitelný katalog (name + description) je v [index.tsv](index.tsv). Jeden dokument zde kdysi žil jako průvodce interakcí mezi managerem a životním stylem; byl přesunut do [.x-cmd/todo/ai-human-interaction-guide.md](../../.x-cmd/todo/ai-human-interaction-guide.md), protože není součástí grafu skill0.
+Buckety: `core/`, `data/`, `it/`, `life/`. Cesta: `<bucket>/<slug>/SKILL.md`. Strojově čitelný katalog (name + description) je v [index.tsv](index.tsv). Jeden dokument zde kdysi žil jako průvodce interakcí mezi managerem a životním stylem; byl přesunut do `.x-cmd/todo/ai-human-interaction-guide.md`, protože není součástí grafu skill0.
 
 ## Cíl → keyresults → x-rule je OKR pracovní postup
 

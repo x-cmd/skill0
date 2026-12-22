@@ -53,6 +53,6 @@ Les données s'accumulent — voir [CLEANUP.md](CLEANUP.md) pour le nettoyage p�
 
 ## Related
 
-- [install](../install/SKILL.md) — install/launch via les canaux x install
-- [devloop](../devloop/SKILL.md) — utilisé pour la vérification visuelle avant/après dans devloop
+- [install](../../core/install/SKILL.md) — install/launch via les canaux x install
+- [devloop](../../core/devloop/SKILL.md) — utilisé pour la vérification visuelle avant/après dans devloop
 - [lovable](../../life/lovable/SKILL.md) — lovable route la vérification web via agent-browser

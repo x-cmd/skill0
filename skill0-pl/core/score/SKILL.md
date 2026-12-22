@@ -28,7 +28,7 @@ Wyjście: `target, total, rank, block, reason, <dim> (X%), evidence`. Suma 0–1
 Więcej przykładów: [EXAMPLE.md](EXAMPLE.md).
 ## Model dwóch plików
 - `*.score.yml` — Standard wielokrotnego użytku: wymiary, czynniki, opisy
-- `**.score.tsv` — Cele + punktacja + dowody; kolumna 1 = nazwa celu
+- `*.score.tsv` — Cele + punktacja + dowody; kolumna 1 = nazwa celu
 `x score compute <yml> <tsv>` działa tak samo jak `python compute.py`.
 ## Scenariusze zastosowania
 1. **Daje agentom przepływ decyzyjny.** score.yml zakotwicza agenta w ustrukturyzowanym procesie — agent podąża za standardem, a nie za nastrojem ostatniej wiadomości.
