@@ -86,5 +86,5 @@ agent-browser --session <proj>-mobile snapshot -i
 ## ที่เกี่ยวข้อง
 
 - [agent-browser](../../it/agent-browser/SKILL.md) — ขั้นตอนการตรวจสอบ
-- [prompt](../../core/prompt/SKILL.md) — การสื่อสารกับ agent
-- [devloop](../../core/devloop/SKILL.md) — โปรเจกต์ lovable ใช้รูปร่างเดียวกับ devloop
+- [prompt](../prompt/SKILL.md) — การสื่อสารกับ agent
+- [devloop](../devloop/SKILL.md) — โปรเจกต์ lovable ใช้รูปร่างเดียวกับ devloop

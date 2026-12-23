@@ -36,4 +36,4 @@ x ccal datadir
 
 참고: 데이터 소스는 https://codeberg.org/x-cmd/ccal-data/releases/download/latest/ccal-data.tar.xz 입니다
 
-공간을 아끼기 위해 `x ccal`은 압축을 해제하지 않고 tar 명령으로 tar.xz 내부를 직접 탐색합니다. 이 방법을 권장하지만, 더 자유로운 처리가 필요하면 필요에 따라 압축을 풀어도 됩니다.
+공간을 아끼기 위해 `x ccal`은 압축을 해제하지 않고 tar 명령으로 tar.xz 내부를 직접 탐색합니다. 我们鼓励这种方法，但如果需要更自由的处理，你可以按需解压。

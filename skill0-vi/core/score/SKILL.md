@@ -28,7 +28,7 @@ Khung chấm điểm theo chiều có trọng số cho AI agent.
 Thêm ví dụ: [EXAMPLE.md](EXAMPLE.md).
 ## Mô hình hai tệp
 - `*.score.yml` — Tiêu chuẩn dùng lại được: các chiều, hệ số, mô tả
-- `*.score.tsv` — Mục tiêu + điểm + bằng chứng; cột 1 = tên mục tiêu
+- `**.score.tsv` — Mục tiêu + điểm + bằng chứng; cột 1 = tên mục tiêu
 `x score compute <yml> <tsv>` tương đương với `python compute.py`.
 ## Kịch bản ứng dụng
 1. **Cho agent một quy trình ra quyết định.** score.yml neo agent vào một quy trình có cấu trúc — agent tuân theo tiêu chuẩn, không theo tâm trạng của tin nhắn gần nhất.

@@ -67,5 +67,5 @@ x-cmd 설치 후 `x env --help` 로 모든 옵션을 확인할 수 있습니다.
 
 ## 관련 스킬
 
-- [install](../../core/install/SKILL.md) — x env use 는 install 의 채널 중 하나
-- [x-cmd](../../core/x-cmd/SKILL.md) — env 의 상위 진입점
+- [install](../install/SKILL.md) — x env use 는 install 의 채널 중 하나
+- [x-cmd](../x-cmd/SKILL.md) — env 의 상위 진입점

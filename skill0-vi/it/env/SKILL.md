@@ -67,5 +67,5 @@ Bắt đầu với những thứ cơ bản nhất. Sẽ bổ sung thêm:
 
 ## Liên quan
 
-- [install](../../core/install/SKILL.md) — x env use là một trong các kênh của install
-- [x-cmd](../../core/x-cmd/SKILL.md) — điểm vào bao trùm cho env
+- [install](../install/SKILL.md) — x env use là một trong các kênh của install
+- [x-cmd](../x-cmd/SKILL.md) — điểm vào bao trùm cho env

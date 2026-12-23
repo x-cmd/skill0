@@ -53,6 +53,6 @@ agent-browser close --all
 
 ## Связанное
 
-- [install](../../core/install/SKILL.md) — установка / запуск через каналы x install
-- [devloop](../../core/devloop/SKILL.md) — используется для визуальной проверки до/после в devloop
+- [install](../install/SKILL.md) — установка / запуск через каналы x install
+- [devloop](../devloop/SKILL.md) — используется для визуальной проверки до/после в devloop
 - [lovable](../../life/lovable/SKILL.md) — lovable направляет верификацию веб-страниц через agent-browser

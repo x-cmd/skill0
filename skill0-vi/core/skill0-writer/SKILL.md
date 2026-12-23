@@ -82,7 +82,7 @@ Thu thập hai loại: **liên kết gốc** (các điểm vào như `llms.txt`,
 - **File phụ (CLEANUP.md, references/*)** có thể dài hơn SKILL.md nhưng 20 dòng đầu vẫn phải gánh phần chính (cùng kim tự tháp).
 - **PHẢI** liên kết đến mọi file phụ từ SKILL.md cha của nó (bắt buộc có liên kết xuôi). Liên kết ngược về SKILL.md cha từ một file phụ là **tùy chọn** — file usecase tham chiếu ngữ cảnh cha một cách ngầm định qua đường dẫn của nó. Quy tắc `sw-1000-no-orphan-docs` trong [skill0-writer.rule.yml](skill0-writer.rule.yml) thực thi điều này.
 - **Phỏng đoán** — hãy nêu các sự thật đã kiểm chứng, hoặc dán nhãn "chưa kiểm chứng".
-- Tránh dùng **biểu tượng cảm xúc**, trừ khi chủ đề skill bắt buộc phải có.
+- **Biểu tượng cảm xúc**, trừ khi chủ đề skill bắt buộc phải có.
 
 ## Liên quan
 

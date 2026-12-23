@@ -13,7 +13,7 @@ LLM は常識を常に吸収していく。skill0 の仕事は規約と情報源
 
 ## サブスキルは 4 つのバケットにまたがる有向グラフを成す
 
-バケット: `core/`、`data/`、`it/`、`life/`。パス: `<bucket>/<slug>/SKILL.md`。機械可読なカタログ（name + description）は [index.tsv](index.tsv) にある。ここにはかつて manager/lifestyle の相互作用ガイドという文書が置かれていたが、skill0 グラフの一部ではないため `.x-cmd/todo/ai-human-interaction-guide.md` へ移された。
+バケット: `core/`、`data/`、`it/`、`life/`。パス: `<bucket>/<slug>/SKILL.md`。機械可読なカタログ（name + description）は [index.tsv](index.tsv) にある。ここにはかつて manager/lifestyle の相互作用ガイドという文書が置かれていたが、skill0 グラフの一部ではないため [.x-cmd/todo/ai-human-interaction-guide.md](../../.x-cmd/todo/ai-human-interaction-guide.md) へ移された。
 
 ## goal → keyresults → x-rule が OKR ワークフロー
 

@@ -75,4 +75,4 @@ Nécessite que le gestionnaire cible soit installé.
 
 - [x-cmd](../x-cmd/SKILL.md) — entrée parapluie qui chapeaute install
 - [agent-browser](../../it/agent-browser/SKILL.md) — install route vers agent-browser quand aucun binaire n'existe
-- [env](../../it/env/SKILL.md) — install et env partagent l'architecture x-channel
+- [env](../env/SKILL.md) — install et env partagent l'architecture x-channel

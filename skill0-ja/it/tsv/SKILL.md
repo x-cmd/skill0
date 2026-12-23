@@ -57,4 +57,4 @@ awk -F'\t' '$3 > 100 {print}' data.tsv
 ## Related
 
 - [csv](../csv/SKILL.md) — 姉妹の列形式ツール（CSV）
-- [ontology-database](../../core/ontology-database/SKILL.md) — ondb のログは TSV 形式
+- [ontology-database](../ontology-database/SKILL.md) — ondb のログは TSV 形式

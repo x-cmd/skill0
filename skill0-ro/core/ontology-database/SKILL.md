@@ -87,7 +87,7 @@ Directive: `type:Name:{required|forbidden|enum|datetime|ref}:...`, `relation:Rel
 
 - `x ondb --help` — referință CLI
 - `x ondb libpath {awk,py,js}` — căi de biblioteci pentru interogări personalizate
-- [ondb SKILL.md](https://github.com/x-cmd/x-cmd/blob/X/mod/ondb/SKILL.md) — documentație completă (scenarii, integrare, interogări personalizate, config SQLite WAL)
+- [ondb SKILL.md](../../../ondb/SKILL.md) — documentație completă (scenarii, integrare, interogări personalizate, config SQLite WAL)
 
 ## Related
 

@@ -8,7 +8,7 @@ Detailed directory structure for the three kinds of paths x repo manages. SKILL.
 |---|---|---|
 | **bare** | `~/.x-repo/.bare/<provider>/<owner>/<name>.git` | git history + worktree registry. Hidden under `.bare/`. |
 | **default worktree** | `~/.x-repo/<provider>/<owner>/<name>` | Auto-created by `x repo update <id>`. Default branch. **Human's view** — leave it for humans. |
-| **named worktree** | `~/.x-repo/<provider>/<owner>/<name>@<wtname>` | Created on demand via `x repo wt <id> <wtname>`. One per identifier / agent. **Agent's workspace**. |
+| **designed worktree** | `~/.x-repo/<provider>/<owner>/<name>@<wtname>` | Created on demand via `x repo wt <id> <wtname>`. One per identifier / agent. **Agent's workspace**. |
 
 ## layout diagram
 
@@ -19,7 +19,7 @@ Detailed directory structure for the three kinds of paths x repo manages. SKILL.
     github.com/x-bash/skill0.git
   github.com/                                     # working trees, visible
     x-bash/repo/                                  # default worktree (auto-created)
-    x-bash/repo@feat-auth/                        # named worktree on feat/auth
+    x-bash/repo@feat-auth/                        # designed worktree on feat/auth
 ```
 
 ## depth-3 invariant
@@ -29,7 +29,7 @@ All paths are exactly **3 levels deep** under `~/.x-repo/` (`<provider>/<owner>/
 - `github.com/x-bash/repo` → 3 levels (`github.com` / `x-bash` / `repo`)
 - `github.com/x-bash/repo@feat~auth` → still 3 levels (`github.com` / `x-bash` / `repo@feat~auth`)
 
-This invariant makes `../<sibling>` from any worktree resolve uniformly to the sibling's default worktree — no matter whether you're in a default wt, a named wt, or a plain clone.
+This invariant makes `../<sibling>` from any worktree resolve uniformly to the sibling's default worktree — no matter whether you're in a default wt, a designed wt, or a plain clone.
 
 ## plain git clones
 

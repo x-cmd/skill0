@@ -86,5 +86,5 @@ Problemy z PWA, problemy z synchronizacją i więcej znajdziesz w [TROUBLESHOOTI
 ## Powiązane
 
 - [agent-browser](../../it/agent-browser/SKILL.md) — przepływ weryfikacji
-- [prompt](../../core/prompt/SKILL.md) — komunikacja z agentem
-- [devloop](../../core/devloop/SKILL.md) — projekty lovable podążają za kształtem devloop
+- [prompt](../prompt/SKILL.md) — komunikacja z agentem
+- [devloop](../devloop/SKILL.md) — projekty lovable podążają za kształtem devloop

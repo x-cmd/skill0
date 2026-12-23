@@ -120,5 +120,5 @@ AI agent'ları için giriş noktası.
 ## İlgili
 
 - [install](../install/SKILL.md) — install, x-cmd'nin kanallarından biri
-- [env](../../it/env/SKILL.md) — env, x-cmd'nin başka bir kanalı
+- [env](../env/SKILL.md) — env, x-cmd'nin başka bir kanalı
 - [agent-browser](../../it/agent-browser/SKILL.md) — agent-browser, x-cmd'nin başka bir kanalı

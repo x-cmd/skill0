@@ -87,7 +87,7 @@ x ondb validate                          # проверяет required, enum, в
 
 - `x ondb --help` — справка по CLI
 - `x ondb libpath {awk,py,js}` — пути к библиотекам для пользовательских запросов
-- [ondb SKILL.md](https://github.com/x-cmd/x-cmd/blob/X/mod/ondb/SKILL.md) — полная документация (сценарии, интеграции, пользовательские запросы, конфигурация SQLite WAL)
+- [ondb SKILL.md](../../../ondb/SKILL.md) — полная документация (сценарии, интеграции, пользовательские запросы, конфигурация SQLite WAL)
 
 ## Связанное
 

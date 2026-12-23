@@ -67,5 +67,5 @@ x env try python3 script.py
 
 ## Related
 
-- [install](../../core/install/SKILL.md) — x env use 是 install 的一个渠道
-- [x-cmd](../../core/x-cmd/SKILL.md) — env 的伞形入口
+- [install](../install/SKILL.md) — x env use 是 install 的一个渠道
+- [x-cmd](../x-cmd/SKILL.md) — env 的伞形入口

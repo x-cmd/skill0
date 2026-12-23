@@ -67,5 +67,5 @@ Začínáme základními věcmi. Bude přidáno:
 
 ## Související
 
-- [install](../../core/install/SKILL.md) — x env use je jedním z kanálů install
-- [x-cmd](../../core/x-cmd/SKILL.md) — zastřešující vstupní bod pro env
+- [install](../install/SKILL.md) — x env use je jedním z kanálů install
+- [x-cmd](../x-cmd/SKILL.md) — zastřešující vstupní bod pro env

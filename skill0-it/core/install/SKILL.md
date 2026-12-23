@@ -77,4 +77,4 @@ Richiede che il gestore di pacchetti di destinazione sia installato.
 
 - [x-cmd](../x-cmd/SKILL.md) — voce ombrello che introduce a install
 - [agent-browser](../../it/agent-browser/SKILL.md) — install instrada verso agent-browser quando non esiste un binario
-- [env](../../it/env/SKILL.md) — install e env condividono l'architettura a canali x
+- [env](../env/SKILL.md) — install e env condividono l'architettura a canali x

@@ -53,6 +53,6 @@ Veri birikir — periyodik temizlik için [CLEANUP.md](CLEANUP.md) dosyasına ba
 
 ## İlgili
 
-- [install](../../core/install/SKILL.md) — x install kanallarıyla kur/başlat
-- [devloop](../../core/devloop/SKILL.md) — devloop'ta görsel önce/sonra doğrulaması için kullanılır
+- [install](../install/SKILL.md) — x install kanallarıyla kur/başlat
+- [devloop](../devloop/SKILL.md) — devloop'ta görsel önce/sonra doğrulaması için kullanılır
 - [lovable](../../life/lovable/SKILL.md) — lovable, web doğrulamasını agent-browser üzerinden yapar

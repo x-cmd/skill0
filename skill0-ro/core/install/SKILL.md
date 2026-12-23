@@ -77,4 +77,4 @@ Necesită ca managerul de pachete țintă să fie instalat.
 
 - [x-cmd](../x-cmd/SKILL.md) — intrare umbrella care deschide ușa spre install
 - [agent-browser](../../it/agent-browser/SKILL.md) — install trimitere către agent-browser când nu există binar
-- [env](../../it/env/SKILL.md) — install și env împart arhitectura de canale x
+- [env](../env/SKILL.md) — install și env împart arhitectura de canale x

@@ -77,4 +77,4 @@ Hedef paket yöneticisinin kurulu olmasını gerektirir.
 
 - [x-cmd](../x-cmd/SKILL.md) — install'in önünde duran şemsiye giriş
 - [agent-browser](../../it/agent-browser/SKILL.md) — ikili dosya yokken install, agent-browser'a yönlendirir
-- [env](../../it/env/SKILL.md) — install ve env aynı kanal mimarisini paylaşır
+- [env](../env/SKILL.md) — install ve env aynı kanal mimarisini paylaşır

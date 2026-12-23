@@ -57,4 +57,4 @@ Commence avec l'essentiel. Ajoutera :
 ## Related
 
 - [csv](../csv/SKILL.md) — outil sibling au format colonne (CSV)
-- [ontology-database](../../core/ontology-database/SKILL.md) — le journal ondb est en TSV
+- [ontology-database](../ontology-database/SKILL.md) — le journal ondb est en TSV

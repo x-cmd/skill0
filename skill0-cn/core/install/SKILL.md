@@ -77,4 +77,4 @@ x apt mirror set tuna     # Debian / Ubuntu 同样形式（也适用于 dnf, pac
 
 - [x-cmd](../x-cmd/SKILL.md) — 在 install 之前的前置伞形入口
 - [agent-browser](../../it/agent-browser/SKILL.md) — 没有二进制时 install 路由到 agent-browser
-- [env](../../it/env/SKILL.md) — install 与 env 共享 x-channel 架构
+- [env](../env/SKILL.md) — install 与 env 共享 x-channel 架构

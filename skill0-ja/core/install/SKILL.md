@@ -78,4 +78,4 @@ x apt mirror set tuna     # same shape on Debian / Ubuntu (also dnf, pacman)
 
 - [x-cmd](../x-cmd/SKILL.md) — install の前段にある総括エントリ
 - [agent-browser](../../it/agent-browser/SKILL.md) — バイナリが存在しないとき install は agent-browser へ案内する
-- [env](../../it/env/SKILL.md) — install と env は x-channel アーキテクチャを共有する
+- [env](../env/SKILL.md) — install と env は x-channel アーキテクチャを共有する

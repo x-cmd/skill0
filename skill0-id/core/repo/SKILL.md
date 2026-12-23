@@ -15,7 +15,7 @@ Semua clone bertemu di `~/.x-repo/<provider>/<owner>/<name>`. Path yang sama unt
 
 - bare: `~/.x-repo/.bare/<provider>/<owner>/<name>.git`
 - wt bawaan: `~/.x-repo/<provider>/<owner>/<name>`
-- wt bernama: `~/.x-repo/<provider>/<owner>/<name>@<wtname>`
+- wt dirancang: `~/.x-repo/<provider>/<owner>/<name>@<wtname>`
 
 `@<wtname>` — wtname adalah pengenal apa pun untuk workspace ini: nama agent/worker, nama branch, tag, SHA pendek, id issue, string bebas. `/` pada wtname di-encode menjadi `~`.
 
@@ -35,7 +35,7 @@ x repo which <id>[@<wtname>]     # resolve id ke path absolut
 
 ## Jangan
 
-- `rm -rf` sebuah worktree bernama. Itu meninggalkan entri basi di registri `worktrees/` milik repo bare. Pakai `x repo wt rm`. Kalau memang harus, jalankan `git -C <bare> worktree prune` sesudahnya.
+- `rm -rf` sebuah worktree yang dirancang. Itu meninggalkan entri basi di registri `worktrees/` milik repo bare. Pakai `x repo wt rm`. Kalau memang harus, jalankan `git -C <bare> worktree prune` sesudahnya.
 
 ## Terkait
 

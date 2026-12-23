@@ -57,4 +57,4 @@ Začínáme základními věcmi. Bude přidáno:
 ## Související
 
 - [csv](../csv/SKILL.md) — sibling nástroj pro sloupcové formáty (CSV)
-- [ontology-database](../../core/ontology-database/SKILL.md) — ondb log je ve formátu TSV
+- [ontology-database](../ontology-database/SKILL.md) — ondb log je ve formátu TSV

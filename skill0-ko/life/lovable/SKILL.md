@@ -86,5 +86,5 @@ PWA 문제, 동기화 등은 [TROUBLESHOOTING.md](TROUBLESHOOTING.md) 참조.
 ## Related
 
 - [agent-browser](../../it/agent-browser/SKILL.md) — 검증 플로우
-- [prompt](../../core/prompt/SKILL.md) — agent와 통신
-- [devloop](../../core/devloop/SKILL.md) — lovable 프로젝트는 devloop 형태를 따름
+- [prompt](../prompt/SKILL.md) — agent와 통신
+- [devloop](../devloop/SKILL.md) — lovable 프로젝트는 devloop 형태를 따름

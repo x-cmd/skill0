@@ -59,4 +59,4 @@ x-cmd 설치 후 `x git --help` 로 모든 옵션을 확인할 수 있습니다.
 
 ## 관련 스킬
 
-- [repo](../../core/repo/SKILL.md) — x repo 를 통해 저장소 탐색/관리
+- [repo](../repo/SKILL.md) — x repo 를 통해 저장소 탐색/관리

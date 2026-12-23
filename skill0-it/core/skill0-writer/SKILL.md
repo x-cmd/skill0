@@ -82,7 +82,7 @@ Raccogli due tipi: **link radice** (punti d'ingresso come `llms.txt`, indice del
 - **Sotto-file (CLEANUP.md, references/*)** possono essere più lunghi di SKILL.md ma le prime 20 righe portano comunque il carico (stessa piramide).
 - **DEVI** collegare ogni sotto-file dal suo SKILL.md genitore (link in avanti obbligatorio). Il link di ritorno dal sotto-file al suo SKILL.md è **facoltativo** — i file usecase referenziano il genitore implicitamente tramite il percorso. Imposto da `sw-1000-no-orphan-docs` in [skill0-writer.rule.yml](skill0-writer.rule.yml).
 - **Speculazione** — enuncia i fatti verificati, oppure etichettali "non testato".
-- Evitare le **emoji** a meno che l'argomento della skill non le richieda.
+- **Emoji** a meno che l'argomento della skill non le richieda.
 
 ## Related
 

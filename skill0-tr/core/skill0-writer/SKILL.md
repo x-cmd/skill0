@@ -82,7 +82,7 @@ Spesifikler çok ayrıntılı ya da çok güncel olduğunda, bir yan dosyaya (`r
 - **Alt dosyalar (CLEANUP.md, references/*)** SKILL.md'den uzun olabilir ama ilk 20 satır yine yükü taşır (aynı piramit).
 - Her alt dosyaya üst SKILL.md'den **mutlaka** bağlantı ver (ileri bağlantı zorunlu). Bir alt dosyadan üst SKILL.md'ye geri bağlantı **isteğe bağlıdır** — usecase dosyaları yollarıyla üste dolaylı olarak atıfta bulunur. [skill0-writer.rule.yml](skill0-writer.rule.yml) içindeki `sw-1000-no-orphan-docs` ile uygulanır.
 - **Tahmin** — test edilmiş olguları belirt ya da "test edilmemiş" diye etiketle.
-- Yeteneğin konusu gerektirmedikçe **emoji** kullanma.
+- **Emoji** ancak yeteneğin konusu gerektiriyorsa.
 
 ## İlgili
 

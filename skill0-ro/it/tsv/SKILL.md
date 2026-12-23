@@ -57,4 +57,4 @@ Pornim de la esențial. Vom adăuga:
 ## Related
 
 - [csv](../csv/SKILL.md) — unealta frate în format columnar (CSV)
-- [ontology-database](../../core/ontology-database/SKILL.md) — log-ul ondb e TSV
+- [ontology-database](../ontology-database/SKILL.md) — log-ul ondb e TSV

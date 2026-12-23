@@ -62,4 +62,4 @@ tldr tar
 ## Связанное
 
 - [git](../git/SKILL.md) — tldr часто используемых подкоманд git
-- [install](../../core/install/SKILL.md) — tldr подкоманд install
+- [install](../install/SKILL.md) — tldr подкоманд install

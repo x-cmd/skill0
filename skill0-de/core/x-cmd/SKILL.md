@@ -120,5 +120,5 @@ Einstieg für KI-Agenten.
 ## Verwandt
 
 - [install](../install/SKILL.md) — install ist einer der x-cmd-Kanäle
-- [env](../../it/env/SKILL.md) — env ist ein anderer x-cmd-Kanal
+- [env](../env/SKILL.md) — env ist ein anderer x-cmd-Kanal
 - [agent-browser](../../it/agent-browser/SKILL.md) — agent-browser ist ein anderer x-cmd-Kanal

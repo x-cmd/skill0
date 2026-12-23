@@ -120,5 +120,5 @@ Entrada para agentes de IA.
 ## Relacionados
 
 - [install](../install/SKILL.md) — install é um dos canais do x-cmd
-- [env](../../it/env/SKILL.md) — env é outro canal do x-cmd
+- [env](../env/SKILL.md) — env é outro canal do x-cmd
 - [agent-browser](../../it/agent-browser/SKILL.md) — agent-browser é outro canal do x-cmd

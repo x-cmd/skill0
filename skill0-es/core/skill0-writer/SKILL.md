@@ -82,7 +82,7 @@ Recopila dos tipos: **enlaces raíz** (puntos de entrada como `llms.txt`, índic
 - **Los subarchivos (CLEANUP.md, references/*)** pueden ser más largos que SKILL.md, pero las primeras 20 líneas siguen sosteniendo la carga (la misma pirámide).
 - **DEBES** enlazar cada subarchivo desde su SKILL.md padre (enlace hacia adelante obligatorio). El enlace de vuelta al SKILL.md padre desde un subarchivo es **opcional** — los archivos usecase referencian al padre implícitamente por su ruta. Lo aplica `sw-1000-no-orphan-docs` en [skill0-writer.rule.yml](skill0-writer.rule.yml).
 - **Especulación** — enuncia hechos comprobados, o etiquétalos como "sin probar".
-- Evita los **emojis** salvo que el tema de la skill los requiera.
+- **Emojis** salvo que el tema de la skill los requiera.
 
 ## Relacionadas
 

@@ -62,4 +62,4 @@ tldr tar
 ## ที่เกี่ยวข้อง
 
 - [git](../git/SKILL.md) — tldr ของคำสั่งย่อย git ที่ใช้บ่อย
-- [install](../../core/install/SKILL.md) — tldr ของคำสั่งย่อย install
+- [install](../install/SKILL.md) — tldr ของคำสั่งย่อย install

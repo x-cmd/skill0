@@ -53,6 +53,6 @@ Dane się kumulują — zobacz [CLEANUP.md](CLEANUP.md), jeśli chcesz je okreso
 
 ## Powiązane
 
-- [install](../../core/install/SKILL.md) — instalacja/uruchomienie przez kanały x install
-- [devloop](../../core/devloop/SKILL.md) — używany do wizualnej weryfikacji przed/po w devloop
+- [install](../install/SKILL.md) — instalacja/uruchomienie przez kanały x install
+- [devloop](../devloop/SKILL.md) — używany do wizualnej weryfikacji przed/po w devloop
 - [lovable](../../life/lovable/SKILL.md) — lovable kieruje weryfikację webową przez agent-browser

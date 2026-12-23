@@ -15,7 +15,7 @@ All clones converge at `~/.x-repo/<provider>/<owner>/<name>`. Same path for ever
 
 - bare: `~/.x-repo/.bare/<provider>/<owner>/<name>.git`
 - default wt: `~/.x-repo/<provider>/<owner>/<name>`
-- named wt: `~/.x-repo/<provider>/<owner>/<name>@<wtname>`
+- designed wt: `~/.x-repo/<provider>/<owner>/<name>@<wtname>`
 
 `@<wtname>` — wtname is any identifier for this workspace: agent/worker name, branch name, tag, short SHA, issue id, free-form string. `/` in wtname encodes to `~`.
 
@@ -35,7 +35,7 @@ x repo which <id>[@<wtname>]     # resolve id to absolute path
 
 ## Don't
 
-- `rm -rf` a named worktree. It leaves stale entries in the bare's `worktrees/` registry. Use `x repo wt rm`. If you must, run `git -C <bare> worktree prune` afterwards.
+- `rm -rf` a designed worktree. It leaves stale entries in the bare's `worktrees/` registry. Use `x repo wt rm`. If you must, run `git -C <bare> worktree prune` afterwards.
 
 ## Related
 

@@ -53,6 +53,6 @@ agent-browser close --all
 
 ## Related
 
-- [install](../../core/install/SKILL.md) — 通過 x install 渠道安裝 / 啓動
-- [devloop](../../core/devloop/SKILL.md) — 用於 devloop 中的可視化改前 / 改後驗證
+- [install](../install/SKILL.md) — 通過 x install 渠道安裝 / 啓動
+- [devloop](../devloop/SKILL.md) — 用於 devloop 中的可視化改前 / 改後驗證
 - [lovable](../../life/lovable/SKILL.md) — lovable 把 Web 驗證走 agent-browser

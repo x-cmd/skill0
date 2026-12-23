@@ -82,7 +82,7 @@ Sbírejte dva typy: **kořenové odkazy** (vstupní body jako `llms.txt`, index 
 - **Dílčí soubory (CLEANUP.md, references/*)** mohou být delší než SKILL.md, ale prvních 20 řádků stále nese tíhu (stejná pyramída).
 - **MUSÍ** odkazovat na každý dílčí soubor z jeho nadřazeného SKILL.md (dopředný odkaz povinný). Zpětný odkaz na nadřazený SKILL.md z dílčího souboru je **volitelný** — soubory usecase odkazují na nadřazený dokument implicitně svou cestou. Vynucuje to `sw-1000-no-orphan-docs` v [skill0-writer.rule.yml](skill0-writer.rule.yml).
 - **Spekulace** — uvádějte ověřená fakta, nebo to označte jako „neotestováno“.
-- **Emoji** nepoužívej, pokud to téma skillu nevyžaduje.
+- **Emoji**, pokud téma skillu nevyžaduje.
 
 ## Související
 

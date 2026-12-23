@@ -120,5 +120,5 @@ Titik masuk untuk agent AI.
 ## Terkait
 
 - [install](../install/SKILL.md) — install adalah salah satu kanal x-cmd
-- [env](../../it/env/SKILL.md) — env adalah kanal x-cmd yang lain
+- [env](../env/SKILL.md) — env adalah kanal x-cmd yang lain
 - [agent-browser](../../it/agent-browser/SKILL.md) — agent-browser adalah kanal x-cmd yang lain

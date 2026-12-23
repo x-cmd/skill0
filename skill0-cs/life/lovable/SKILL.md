@@ -86,5 +86,5 @@ Pro problémy s PWA, problémy se synchronizací a další viz [TROUBLESHOOTING.
 ## Související
 
 - [agent-browser](../../it/agent-browser/SKILL.md) — postup ověřování
-- [prompt](../../core/prompt/SKILL.md) — komunikace s agentem
-- [devloop](../../core/devloop/SKILL.md) — projekty v lovable sledují strukturu devloopu
+- [prompt](../prompt/SKILL.md) — komunikace s agentem
+- [devloop](../devloop/SKILL.md) — projekty v lovable sledují strukturu devloopu

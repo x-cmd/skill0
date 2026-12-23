@@ -57,4 +57,4 @@ awk -F'\t' '$3 > 100 {print}' data.tsv
 ## Related
 
 - [csv](../csv/SKILL.md) — «сестринський» інструмент для табличних форматів (CSV)
-- [ontology-database](../../core/ontology-database/SKILL.md) — журнал ondb має формат TSV
+- [ontology-database](../ontology-database/SKILL.md) — журнал ondb має формат TSV

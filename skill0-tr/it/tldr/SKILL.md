@@ -62,4 +62,4 @@ Temel olanlarla başlıyor. Eklenecekler:
 ## İlgili
 
 - [git](../git/SKILL.md) — sık kullanılan git alt komutlarının tldr'ı
-- [install](../../core/install/SKILL.md) — install alt komutlarının tldr'ı
+- [install](../install/SKILL.md) — install alt komutlarının tldr'ı

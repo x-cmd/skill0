@@ -67,5 +67,5 @@ Startet mit dem Wesentlichen. Hinzu kommen:
 
 ## Verwandt
 
-- [install](../../core/install/SKILL.md) — x env use ist einer der Kanäle von install
-- [x-cmd](../../core/x-cmd/SKILL.md) — übergeordneter Einstiegspunkt für env
+- [install](../install/SKILL.md) — x env use ist einer der Kanäle von install
+- [x-cmd](../x-cmd/SKILL.md) — übergeordneter Einstiegspunkt für env

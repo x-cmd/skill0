@@ -120,5 +120,5 @@ Punct de intrare pentru agenții AI.
 ## Related
 
 - [install](../install/SKILL.md) — install e unul dintre canalele x-cmd
-- [env](../../it/env/SKILL.md) — env e alt canal x-cmd
+- [env](../env/SKILL.md) — env e alt canal x-cmd
 - [agent-browser](../../it/agent-browser/SKILL.md) — agent-browser e alt canal x-cmd

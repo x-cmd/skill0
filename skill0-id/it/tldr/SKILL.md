@@ -62,4 +62,4 @@ Mulai dari yang paling dasar. Akan ditambahkan:
 ## Terkait
 
 - [git](../git/SKILL.md) — tldr subperintah git yang sering dipakai
-- [install](../../core/install/SKILL.md) — tldr subperintah install
+- [install](../install/SKILL.md) — tldr subperintah install

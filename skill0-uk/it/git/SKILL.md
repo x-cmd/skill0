@@ -59,4 +59,4 @@ x git hook
 
 ## Related
 
-- [repo](../../core/repo/SKILL.md) — відкривайте та керуйте репозиторіями через x repo
+- [repo](../repo/SKILL.md) — відкривайте та керуйте репозиторіями через x repo

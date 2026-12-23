@@ -77,4 +77,4 @@ x apt mirror set tuna     # та же форма на Debian / Ubuntu (такж�
 
 - [x-cmd](../x-cmd/SKILL.md) — umbrella-запись, перед которой стоит install
 - [agent-browser](../../it/agent-browser/SKILL.md) — install перенаправляет на agent-browser, когда бинарника нет
-- [env](../../it/env/SKILL.md) — install и env разделяют архитектуру x-каналов
+- [env](../env/SKILL.md) — install и env разделяют архитектуру x-каналов

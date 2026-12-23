@@ -15,7 +15,7 @@ metadata:
 
 - bare: `~/.x-repo/.bare/<provider>/<owner>/<name>.git`
 - default wt: `~/.x-repo/<provider>/<owner>/<name>`
-- іменований wt: `~/.x-repo/<provider>/<owner>/<name>@<wtname>`
+- designed wt: `~/.x-repo/<provider>/<owner>/<name>@<wtname>`
 
 `@<wtname>` — wtname є будь-яким ідентифікатором цього workspace: назвою агента/воркера, назвою гілки, тегом, коротким SHA, issue id, довільним рядком. `/` у wtname кодується як `~`.
 
@@ -35,7 +35,7 @@ x repo which <id>[@<wtname>]     # resolve id to absolute path
 
 ## Не робіть
 
-- Не робіть `rm -rf` на іменованому worktree. Це залишає застарілі записи в реєстрі `worktrees/` bare-репозиторію. Скористайтеся `x repo wt rm`. Якщо все ж доводиться, після цього виконайте `git -C <bare> worktree prune`.
+- Не робіть `rm -rf` на designed worktree. Це залишає застарілі записи в реєстрі `worktrees/` bare-репозиторію. Скористайтеся `x repo wt rm`. Якщо все ж доводиться, після цього виконайте `git -C <bare> worktree prune`.
 
 ## Пов'язане
 

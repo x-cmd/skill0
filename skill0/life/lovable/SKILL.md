@@ -86,5 +86,5 @@ For PWA issues, sync problems, and more, see [TROUBLESHOOTING.md](TROUBLESHOOTIN
 ## Related
 
 - [agent-browser](../../it/agent-browser/SKILL.md) — verification flow
-- [prompt](../../core/prompt/SKILL.md) — communicating with the agent
-- [devloop](../../core/devloop/SKILL.md) — lovable projects follow devloop shape
+- [prompt](../prompt/SKILL.md) — communicating with the agent
+- [devloop](../devloop/SKILL.md) — lovable projects follow devloop shape

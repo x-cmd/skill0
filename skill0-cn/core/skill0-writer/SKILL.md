@@ -33,7 +33,7 @@ description: <1-2 sentence summary an agent uses to decide whether to load>
 
 ## 机械检查
 
-见 [skill0-writer.rule.yml](../../../skill0/core/skill0-writer/skill0-writer.rule.yml)。运行 `x rule lint skill0-writer.rule.yml` 与 `x rule check -r skill0-writer.rule.yml lib/skill0/`。覆盖：YFM 存在 + name/description 字段、name 格式、行数 ≤ 100（理想 50）、section 顺序 install → usage → advanced → links、纯英文、无引言 / 无结论 / 无重复、无孤儿文件。
+见 [skill0-writer.rule.yml](skill0-writer.rule.yml)。运行 `x rule lint skill0-writer.rule.yml` 与 `x rule check -r skill0-writer.rule.yml lib/skill0/`。覆盖：YFM 存在 + name/description 字段、name 格式、行数 ≤ 100（理想 50）、section 顺序 install → usage → advanced → links、纯英文、无引言 / 无结论 / 无重复、无孤儿文件。
 
 ## 截断安全性检查
 
@@ -76,12 +76,12 @@ skill 承载解题角度、约定、输出形态与源指针。它 **不** 承�
 ## 软 caveat（判断题）
 
 - **子文件（CLEANUP.md, references/*）** 可以比 SKILL.md 长，但前 20 行仍承重（同样金字塔）。
-- **必须** 从父 SKILL.md 链接每个子文件（前向链接必须）。从子文件回链父 SKILL.md **可选** —— usecase 文件通过路径隐式引用父文件。由 `sw-1000-no-orphan-docs` 在 [skill0-writer.rule.yml](../../../skill0/core/skill0-writer/skill0-writer.rule.yml) 中强制。
+- **必须** 从父 SKILL.md 链接每个子文件（前向链接必须）。从子文件回链父 SKILL.md **可选** —— usecase 文件通过路径隐式引用父文件。由 `sw-1000-no-orphan-docs` 在 [skill0-writer.rule.yml](skill0-writer.rule.yml) 中强制。
 - **猜测** —— 写经过测试的事实，或标注"untested"。
-- **Emoji** —— 除非 skill 主题需要，否则不要使用。
+- **Emoji** —— 除非 skill 主题需要。
 
 ## Related
 
 - [yfm](../yfm/SKILL.md) — skill0-writer 强制第 1 层的 YFM 约定
 - [naming](../naming/SKILL.md) — 命名也遵循 writer 规则
-- [skill0-writer.rule.yml](../../../skill0/core/skill0-writer/skill0-writer.rule.yml) — 机械强制
+- [skill0-writer.rule.yml](skill0-writer.rule.yml) — 机械强制

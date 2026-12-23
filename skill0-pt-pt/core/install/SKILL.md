@@ -78,4 +78,4 @@ Requer que o gestor de pacotes em causa esteja instalado.
 
 - [x-cmd](../x-cmd/SKILL.md) — entrada abrangente que está à frente do install
 - [agent-browser](../../it/agent-browser/SKILL.md) — o install encaminha para o agent-browser quando não existe binário
-- [env](../../it/env/SKILL.md) — install e env partilham a arquitetura de canais x
+- [env](../env/SKILL.md) — install e env partilham a arquitetura de canais x

@@ -59,4 +59,4 @@ Starting with GitHub basics. Will add:
 
 ## Related
 
-- [repo](../../core/repo/SKILL.md) — discover/manage repos via x repo
+- [repo](../repo/SKILL.md) — discover/manage repos via x repo

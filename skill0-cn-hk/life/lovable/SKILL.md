@@ -86,5 +86,5 @@ PWA 問題、同步問題等見 [TROUBLESHOOTING.md](TROUBLESHOOTING.md)。
 ## Related
 
 - [agent-browser](../../it/agent-browser/SKILL.md) —— 驗證流
-- [prompt](../../core/prompt/SKILL.md) —— 與 agent 通信
-- [devloop](../../core/devloop/SKILL.md) —— lovable 項目遵循 devloop 形態
+- [prompt](../prompt/SKILL.md) —— 與 agent 通信
+- [devloop](../devloop/SKILL.md) —— lovable 項目遵循 devloop 形態

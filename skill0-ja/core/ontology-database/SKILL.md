@@ -87,7 +87,7 @@ x ondb validate                          # checks required, enum, dangling refs,
 
 - `x ondb --help` — CLI リファレンス
 - `x ondb libpath {awk,py,js}` — カスタムクエリのためのライブラリパス
-- [ondb SKILL.md](https://github.com/x-cmd/x-cmd/blob/X/mod/ondb/SKILL.md) — 完全なドキュメント（シナリオ、連携、カスタムクエリ、SQLite WAL 設定）
+- [ondb SKILL.md](../../../ondb/SKILL.md) — 完全なドキュメント（シナリオ、連携、カスタムクエリ、SQLite WAL 設定）
 
 ## Related
 

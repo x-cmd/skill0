@@ -77,4 +77,4 @@ Memerlukan package manager target untuk sudah terpasang.
 
 - [x-cmd](../x-cmd/SKILL.md) — pintu masuk payung yang mengarahkan ke install
 - [agent-browser](../../it/agent-browser/SKILL.md) — install mengarahkan ke agent-browser saat binari tidak tersedia
-- [env](../../it/env/SKILL.md) — install dan env berbagi arsitektur kanal x
+- [env](../env/SKILL.md) — install dan env berbagi arsitektur kanal x

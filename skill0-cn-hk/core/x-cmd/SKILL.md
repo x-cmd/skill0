@@ -120,5 +120,5 @@ AI agent 的入口。
 ## Related
 
 - [install](../install/SKILL.md) — install 是 x-cmd 的一個渠道
-- [env](../../it/env/SKILL.md) — env 是 x-cmd 的另一個渠道
+- [env](../env/SKILL.md) — env 是 x-cmd 的另一個渠道
 - [agent-browser](../../it/agent-browser/SKILL.md) — agent-browser 是 x-cmd 的另一個渠道

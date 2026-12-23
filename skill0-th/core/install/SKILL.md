@@ -77,4 +77,4 @@ x apt mirror set tuna     # รูปแบบเดียวกันบน Deb
 
 - [x-cmd](../x-cmd/SKILL.md) — จุดเข้าหลักที่นำทางไปยัง install
 - [agent-browser](../../it/agent-browser/SKILL.md) — เมื่อไม่มีไบนารี install จะส่งต่อไปยัง agent-browser
-- [env](../../it/env/SKILL.md) — install และ env ใช้สถาปัตยกรรมช่องทางของ x ร่วมกัน
+- [env](../env/SKILL.md) — install และ env ใช้สถาปัตยกรรมช่องทางของ x ร่วมกัน

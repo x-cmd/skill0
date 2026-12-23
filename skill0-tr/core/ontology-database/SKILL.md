@@ -87,7 +87,7 @@ Yönergeler: `type:Name:{required|forbidden|enum|datetime|ref}:...`, `relation:R
 
 - `x ondb --help` — CLI referansı
 - `x ondb libpath {awk,py,js}` — özel sorgular için kütüphane yolları
-- [ondb SKILL.md](https://github.com/x-cmd/x-cmd/blob/X/mod/ondb/SKILL.md) — tam dokümantasyon (senaryolar, entegrasyon, özel sorgular, SQLite WAL yapılandırması)
+- [ondb SKILL.md](../../../ondb/SKILL.md) — tam dokümantasyon (senaryolar, entegrasyon, özel sorgular, SQLite WAL yapılandırması)
 
 ## İlgili
 

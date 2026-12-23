@@ -86,5 +86,5 @@ Vấn đề PWA, vấn đề đồng bộ và những điều khác, xem [TROUBL
 ## Liên quan
 
 - [agent-browser](../../it/agent-browser/SKILL.md) — quy trình xác minh
-- [prompt](../../core/prompt/SKILL.md) — giao tiếp với agent
-- [devloop](../../core/devloop/SKILL.md) — dự án lovable tuân theo hình dạng devloop
+- [prompt](../prompt/SKILL.md) — giao tiếp với agent
+- [devloop](../devloop/SKILL.md) — dự án lovable tuân theo hình dạng devloop

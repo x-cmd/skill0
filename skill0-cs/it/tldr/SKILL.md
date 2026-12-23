@@ -62,4 +62,4 @@ Začínáme základními věcmi. Bude přidáno:
 ## Související
 
 - [git](../git/SKILL.md) — tldr běžně používaných dílčích příkazů gitu
-- [install](../../core/install/SKILL.md) — tldr dílčích příkazů install
+- [install](../install/SKILL.md) — tldr dílčích příkazů install

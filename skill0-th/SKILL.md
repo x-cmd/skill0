@@ -13,7 +13,7 @@ LLM ดูดกลื่นความรู้สามัญอย่าง�
 
 ## Sub-skills เรียงเป็นกราฟกำหนดทิศใน 4 หมวด
 
-หมวดคือ `core/`, `data/`, `it/`, `life/` เส้นทางคือ `<bucket>/<slug>/SKILL.md` แคตตาล็อกที่เครื่องอ่านได้ (name + description) อยู่ที่ [index.tsv](index.tsv) เคยมีเอกสารฉบับหนึ่งอยู่ตรงนี้ในฐานะคู่มือปฏิสัมพันธ์สำหรับ manager/lifestyle ต่อมาถูกย้ายไปที่ `.x-cmd/todo/ai-human-interaction-guide.md` เพราะไม่ได้เป็นส่วนหนึ่งของกราฟ skill0
+หมวดคือ `core/`, `data/`, `it/`, `life/` เส้นทางคือ `<bucket>/<slug>/SKILL.md` แคตตาล็อกที่เครื่องอ่านได้ (name + description) อยู่ที่ [index.tsv](index.tsv) เคยมีเอกสารฉบับหนึ่งอยู่ตรงนี้ในฐานะคู่มือปฏิสัมพันธ์สำหรับ manager/lifestyle ต่อมาถูกย้ายไปที่ [.x-cmd/todo/ai-human-interaction-guide.md](../../.x-cmd/todo/ai-human-interaction-guide.md) เพราะไม่ได้เป็นส่วนหนึ่งของกราฟ skill0
 
 ## เป้าหมาย → keyresults → x-rule คือขั้นตอน OKR
 

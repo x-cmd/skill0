@@ -67,5 +67,5 @@ x-cmd をインストールしたら `x env --help` ですべてのオプショ�
 
 ## Related
 
-- [install](../../core/install/SKILL.md) — x env use は install のチャネルのひとつ
-- [x-cmd](../../core/x-cmd/SKILL.md) — env の傘（umbrella）エントリーポイント
+- [install](../install/SKILL.md) — x env use は install のチャネルのひとつ
+- [x-cmd](../x-cmd/SKILL.md) — env の傘（umbrella）エントリーポイント

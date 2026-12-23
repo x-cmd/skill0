@@ -13,7 +13,7 @@ LLM 持續吸收常識；skill0 的工作是編碼約定與源指針，然後隨
 
 ## 子技能在 4 個 bucket 中形成有向圖
 
-Buckets: `core/`、`data/`、`it/`、`life/`。路徑：`<bucket>/<slug>/SKILL.md`。機器可讀目錄（name + description）見 [index.tsv](../skill0/index.tsv)。曾有一份文檔作為 manager/lifestyle 交互指南放在此處；現已移至 `.x-cmd/todo/ai-human-interaction-guide.md`，因為它不屬於 skill0 圖。
+Buckets: `core/`、`data/`、`it/`、`life/`。路徑：`<bucket>/<slug>/SKILL.md`。機器可讀目錄（name + description）見 [index.tsv](index.tsv)。曾有一份文檔作為 manager/lifestyle 交互指南放在此處；現已移至 [.x-cmd/todo/ai-human-interaction-guide.md](../../.x-cmd/todo/ai-human-interaction-guide.md)，因為它不屬於 skill0 圖。
 
 ## 目標 → keyresults → x-rule 是 OKR 工作流
 

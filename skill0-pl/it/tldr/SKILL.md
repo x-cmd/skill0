@@ -62,4 +62,4 @@ Zaczyna od podstaw. Planowane dodatki:
 ## Powiązane
 
 - [git](../git/SKILL.md) — tldr najczęściej używanych podpoleceń gita
-- [install](../../core/install/SKILL.md) — tldr podpoleceń install
+- [install](../install/SKILL.md) — tldr podpoleceń install

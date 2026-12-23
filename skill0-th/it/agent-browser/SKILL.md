@@ -53,6 +53,6 @@ agent-browser close --all
 
 ## ที่เกี่ยวข้อง
 
-- [install](../../core/install/SKILL.md) — ติดตั้ง/เปิดใช้งานผ่านช่องทางของ x install
-- [devloop](../../core/devloop/SKILL.md) — ใช้ใน devloop เพื่อตรวจสอบภาพก่อน-หลัง
+- [install](../install/SKILL.md) — ติดตั้ง/เปิดใช้งานผ่านช่องทางของ x install
+- [devloop](../devloop/SKILL.md) — ใช้ใน devloop เพื่อตรวจสอบภาพก่อน-หลัง
 - [lovable](../../life/lovable/SKILL.md) — lovable ใช้ agent-browser ในการตรวจสอบเว็บ

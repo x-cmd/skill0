@@ -29,7 +29,7 @@ AI agent'ları için ağırlıklı boyut puanlama çerçevesi.
 Daha fazla örnek: [EXAMPLE.md](EXAMPLE.md).
 ## İki dosyalı model
 - `*.score.yml` — Yeniden kullanılabilir standart: boyutlar, faktörler, açıklamalar
-- `*.score.tsv` — Hedefler + puanlar + kanıt; 1. sütun = hedef adı
+- `**.score.tsv` — Hedefler + puanlar + kanıt; 1. sütun = hedef adı
 `x score compute <yml> <tsv>` — `python compute.py` ile aynı.
 ## Uygulama senaryoları
 1. **Agent'lara karar iş akışı verir.** score.yml, agent'ı yapılandırılmış bir sürece çıpeklidir — agent son mesajın ruh haline değil standarda uyar.

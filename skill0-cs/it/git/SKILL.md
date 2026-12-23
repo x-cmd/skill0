@@ -59,4 +59,4 @@ Začínáme základy GitHubu. Bude přidáno:
 
 ## Související
 
-- [repo](../../core/repo/SKILL.md) — objevování/správa repozitářů přes x repo
+- [repo](../repo/SKILL.md) — objevování/správa repozitářů přes x repo

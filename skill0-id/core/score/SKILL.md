@@ -28,7 +28,7 @@ Keluaran: `target, total, rank, block, reason, <dim> (X%), evidence`. Total 0–
 Contoh lebih banyak: [EXAMPLE.md](EXAMPLE.md).
 ## Model dua file
 - `*.score.yml` — Standar yang bisa dipakai ulang: dimensi, faktor, deskripsi
-- `*.score.tsv` — Target + skor + bukti; kolom 1 = nama target
+- `**.score.tsv` — Target + skor + bukti; kolom 1 = nama target
 `x score compute <yml> <tsv>` sama dengan `python compute.py`.
 ## Skenario penerapan
 1. **Memberi agent alur kerja pengambilan keputusan.** score.yml mengikat agent ke proses terstruktur — agent mengikuti standar, bukan suasana hati pesan terakhir.

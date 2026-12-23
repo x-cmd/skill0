@@ -57,4 +57,4 @@ Empezando por lo esencial. Se añadirá:
 ## Relacionadas
 
 - [csv](../csv/SKILL.md) — herramienta hermana de formato columnar (CSV)
-- [ontology-database](../../core/ontology-database/SKILL.md) — el log de ondb es TSV
+- [ontology-database](../ontology-database/SKILL.md) — el log de ondb es TSV

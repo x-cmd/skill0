@@ -8,7 +8,7 @@ x repo 管理的三类路径的详细目录结构。SKILL.md 给出操作规则�
 |---|---|---|
 | **bare** | `~/.x-repo/.bare/<provider>/<owner>/<name>.git` | git 历史 + worktree 注册表。隐藏在 `.bare/` 下。 |
 | **default worktree** | `~/.x-repo/<provider>/<owner>/<name>` | 由 `x repo update <id>` 自动创建。默认分支。**人的视图** —— 留给人用。 |
-| **named worktree** | `~/.x-repo/<provider>/<owner>/<name>@<wtname>` | 按需通过 `x repo wt <id> <wtname>` 创建。每个标识符 / agent 一个。**agent 的工作区**。 |
+| **designed worktree** | `~/.x-repo/<provider>/<owner>/<name>@<wtname>` | 按需通过 `x repo wt <id> <wtname>` 创建。每个标识符 / agent 一个。**agent 的工作区**。 |
 
 ## 布局示意
 

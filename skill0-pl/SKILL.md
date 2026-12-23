@@ -13,7 +13,7 @@ LLM ciągle przyswaja sobie wiedzę pospolitą; zadaniem skill0 jest zakodować 
 
 ## Podumiejętności tworzą graf skierowany w obrębie 4 wiader
 
-Wiadra: `core/`, `data/`, `it/`, `life/`. Ścieżka: `<bucket>/<slug>/SKILL.md`. Katalog czytelny maszynowo (nazwa + opis) znajduje się w [index.tsv](index.tsv). Dawniej mieszkał tu jeden dokument będący przewodnikiem interakcji menedżer/życie; przeniesiono go do `.x-cmd/todo/ai-human-interaction-guide.md`, ponieważ nie jest częścią grafu skill0.
+Wiadra: `core/`, `data/`, `it/`, `life/`. Ścieżka: `<bucket>/<slug>/SKILL.md`. Katalog czytelny maszynowo (nazwa + opis) znajduje się w [index.tsv](index.tsv). Dawniej mieszkał tu jeden dokument będący przewodnikiem interakcji menedżer/życie; przeniesiono go do [.x-cmd/todo/ai-human-interaction-guide.md](../../.x-cmd/todo/ai-human-interaction-guide.md), ponieważ nie jest częścią grafu skill0.
 
 ## Cel → wyniki kluczowe → x-rule to przepływ OKR
 

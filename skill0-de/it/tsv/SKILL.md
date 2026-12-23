@@ -57,4 +57,4 @@ Startet mit dem Wesentlichen. Hinzu kommen:
 ## Verwandt
 
 - [csv](../csv/SKILL.md) — verwandtes Werkzeug für Spaltenformate (CSV)
-- [ontology-database](../../core/ontology-database/SKILL.md) — das ondb-Log ist TSV
+- [ontology-database](../ontology-database/SKILL.md) — das ondb-Log ist TSV

@@ -30,7 +30,7 @@ Saída: `target, total, rank, block, reason, <dim> (X%), evidence`. Total 0–10
 Mais exemplos: [EXAMPLE.md](EXAMPLE.md).
 ## Modelo de dois arquivos
 - `*.score.yml` — Padrão reutilizável: dimensões, fatores, descrições
-- `*.score.tsv` — Alvos + pontuações + evidências; coluna 1 = nome do alvo
+- `**.score.tsv` — Alvos + pontuações + evidências; coluna 1 = nome do alvo
 `x score compute <yml> <tsv>` é o mesmo que `python compute.py`.
 ## Cenários de aplicação
 1. **Dá ao agente um workflow de decisão.** O score.yml ancora o agente a um processo estruturado — o agente segue o padrão, não o humor da última mensagem.

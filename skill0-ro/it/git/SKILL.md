@@ -59,4 +59,4 @@ Pornim de la bazele GitHub. Vom adăuga:
 
 ## Related
 
-- [repo](../../core/repo/SKILL.md) — descoperă/gestionează repo-uri prin x repo
+- [repo](../repo/SKILL.md) — descoperă/gestionează repo-uri prin x repo

@@ -87,7 +87,7 @@ x ondb validate                          # ตรวจ required enum ลิง�
 
 - `x ondb --help` — คู่มือ CLI
 - `x ondb libpath {awk,py,js}` — เส้นทางไลบรารีสำหรับเขียนคิวรีเอง
-- [ondb SKILL.md](https://github.com/x-cmd/x-cmd/blob/X/mod/ondb/SKILL.md) — เอกสารฉบับเต็ม (สถานการณ์ใช้งาน การผสานรวม คิวรีเอง การตั้งค่า SQLite WAL)
+- [ondb SKILL.md](../../../ondb/SKILL.md) — เอกสารฉบับเต็ม (สถานการณ์ใช้งาน การผสานรวม คิวรีเอง การตั้งค่า SQLite WAL)
 
 ## ที่เกี่ยวข้อง
 

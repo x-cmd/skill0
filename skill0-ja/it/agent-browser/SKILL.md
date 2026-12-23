@@ -53,6 +53,6 @@ agent-browser close --all
 
 ## Related
 
-- [install](../../core/install/SKILL.md) — x install のチャネルでインストール / 起動する
-- [devloop](../../core/devloop/SKILL.md) — devloop での視覚的なビフォー/アフター検証に使う
+- [install](../install/SKILL.md) — x install のチャネルでインストール / 起動する
+- [devloop](../devloop/SKILL.md) — devloop での視覚的なビフォー/アフター検証に使う
 - [lovable](../../life/lovable/SKILL.md) — lovable は Web 検証を agent-browser 経由で行う

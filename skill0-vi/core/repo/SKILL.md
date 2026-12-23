@@ -15,7 +15,7 @@ Mọi bản clone đều hội tụ về `~/.x-repo/<provider>/<owner>/<name>`. 
 
 - bare: `~/.x-repo/.bare/<provider>/<owner>/<name>.git`
 - default wt: `~/.x-repo/<provider>/<owner>/<name>`
-- wt có tên: `~/.x-repo/<provider>/<owner>/<name>@<wtname>`
+- designed wt: `~/.x-repo/<provider>/<owner>/<name>@<wtname>`
 
 `@<wtname>` — wtname là bất kỳ định danh nào cho workspace này: tên agent/worker, tên branch, tag, SHA ngắn, issue id, chuỗi tự do. Ký tự `/` trong wtname được mã hóa thành `~`.
 
@@ -35,7 +35,7 @@ x repo which <id>[@<wtname>]     # phân giải id thành đường dẫn tuyệ
 
 ## Đừng
 
-- `rm -rf` một worktree có tên. Nó để lại các mục cũ trong sổ đăng ký `worktrees/` của bản bare. Hãy dùng `x repo wt rm`. Nếu buộc phải làm vậy, hãy chạy `git -C <bare> worktree prune` sau.
+- `rm -rf` một designed worktree. Nó để lại các mục cũ trong sổ đăng ký `worktrees/` của bản bare. Hãy dùng `x repo wt rm`. Nếu buộc phải làm vậy, hãy chạy `git -C <bare> worktree prune` sau.
 
 ## Liên quan
 

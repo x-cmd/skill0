@@ -67,5 +67,5 @@ Começando pelo essencial. Vamos adicionar:
 
 ## Relacionados
 
-- [install](../../core/install/SKILL.md) — `x env use` é um dos canais do install
-- [x-cmd](../../core/x-cmd/SKILL.md) — ponto de entrada geral do env
+- [install](../install/SKILL.md) — `x env use` é um dos canais do install
+- [x-cmd](../x-cmd/SKILL.md) — ponto de entrada geral do env

@@ -82,7 +82,7 @@ Adună două tipuri: **linkuri rădăcină** (puncte de intrare ca `llms.txt`, i
 - **Sub-fișierele (CLEANUP.md, references/*)** pot fi mai lungi decât SKILL.md, dar primele 20 de linii poartă tot povara (aceeași piramidă).
 - **TREBUIE** să lege fiecare sub-fișier din SKILL.md-ul părinte (link înainte obligatoriu). Linkul înapoi către SKILL.md din partea unui sub-fișier e **opțional** — fișierele usecase trimit implicit la părinte prin calea lor. Impus de `sw-1000-no-orphan-docs` în [skill0-writer.rule.yml](skill0-writer.rule.yml).
 - **Speculație** — enunță fapte testate sau etichetează "netestat".
-- Evită **emoji**, cu excepția cazului în care subiectul skill-ului le cere.
+- **Emoji** doar dacă subiectul skill-ului le cere.
 
 ## Related
 

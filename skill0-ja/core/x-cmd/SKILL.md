@@ -120,5 +120,5 @@ AI agent の入口。
 ## Related
 
 - [install](../install/SKILL.md) — install は x-cmd のチャネルの 1 つ
-- [env](../../it/env/SKILL.md) — env は x-cmd の別のチャネル
+- [env](../env/SKILL.md) — env は x-cmd の別のチャネル
 - [agent-browser](../../it/agent-browser/SKILL.md) — agent-browser は x-cmd の別のチャネル

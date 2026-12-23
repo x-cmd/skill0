@@ -62,4 +62,4 @@ tldr tar
 ## Related
 
 - [git](../git/SKILL.md) — よく使う git サブコマンドの tldr
-- [install](../../core/install/SKILL.md) — install サブコマンドの tldr
+- [install](../install/SKILL.md) — install サブコマンドの tldr

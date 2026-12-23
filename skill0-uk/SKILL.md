@@ -13,7 +13,7 @@ LLM постійно вбирає здоровий глузд; завдання 
 
 ## Під-навички утворюють орієнтований граф у 4 категоріях
 
-Категорії: `core/`, `data/`, `it/`, `life/`. Шлях: `<bucket>/<slug>/SKILL.md`. Машиночитний каталог (name + description) — у [index.tsv](index.tsv). Колись тут жив один документ як посібник із взаємодії менеджера й способу життя; його перенесли в `.x-cmd/todo/ai-human-interaction-guide.md`, бо він не є частиною графу skill0.
+Категорії: `core/`, `data/`, `it/`, `life/`. Шлях: `<bucket>/<slug>/SKILL.md`. Машиночитний каталог (name + description) — у [index.tsv](index.tsv). Колись тут жив один документ як посібник із взаємодії менеджера й способу життя; його перенесли в [.x-cmd/todo/ai-human-interaction-guide.md](../../.x-cmd/todo/ai-human-interaction-guide.md), бо він не є частиною графу skill0.
 
 ## Ціль → keyresults → x-rule — це робочий процес OKR
 
