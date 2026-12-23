@@ -16,14 +16,14 @@ confidence: "high"
 
 ## i18n 目录结构(2026-10-21 建立)
 
-skill0 仓库以**目录镜像**方式为 17 种语言提供 SKILL 文档:
+skill0 仓库以**目录镜像**方式为 20 种语言提供 SKILL 文档:
 
 | 目录 | 语言 | 状态 |
 |---|---|---|
 | `skill0/` | English | 权威源 |
 | `skill0-cn/` | 简体中文 | 已存在(SKILL.md + 22 伴生 .md,粗粒度但稳定) |
 | `skill0-cn-hk/` | 繁體中文 | 已存在(legacy,不动) |
-| `skill0-{cs,de,es,fr,id,it,ja,ko,pl,pt,ro,ru,th,tr,uk,vi}/` | draw 17-lang 列表去掉 cn/cn-hk | 新建(32 SKILL.md 已译 + 78 英文伴生镜像) |
+| `skill0-{cs,de,es,fr,id,it,ja,ko,pl,pt-br,pt-pt,ro,ru,th,tr,uk,vi}/` | draw 17-lang 列表去掉 cn/cn-hk;葡萄牙语不设通用 `pt`,拆为 `pt-br`(巴西)与 `pt-pt`(欧洲) | 新建(32 SKILL.md 已译 + 78 英文伴生镜像) |
 
 每个 `<lang>` 目录 **统一**含有:
 
@@ -54,7 +54,7 @@ skill0 仓库以**目录镜像**方式为 17 种语言提供 SKILL 文档:
 沿用 `x-cmd/draw` README 顶部 17-lang 列表 + 历史 en/cn/cn-hk:
 
 ```
-en  cn  cs  de  es  fr  id  it  ja  ko  pl  pt  ro  ru  th  tr  uk  vi
+en  cn  cs  de  es  fr  id  it  ja  ko  pl  pt-br  pt-pt  ro  ru  th  tr  uk  vi
                    (+cn-hk 繁体 legacy, 不动)
 ```
 
@@ -109,7 +109,7 @@ en  cn  cs  de  es  fr  id  it  ja  ko  pl  pt  ro  ru  th  tr  uk  vi
 |---|---|
 | 权威 EN 源 | `skill0/SKILL.md` (root) |
 | CN 样本(翻译参考) | `skill0-cn/SKILL.md` |
-| 新 16 lang | `skill0-{cs,de,es,fr,id,it,ja,ko,pl,pt,ro,ru,th,tr,uk,vi}/` |
+| 新 17 lang | `skill0-{cs,de,es,fr,id,it,ja,ko,pl,pt-br,pt-pt,ro,ru,th,tr,uk,vi}/` |
 | 翻译分支 | `feat/i18n-skill0-16lang` |
 | draw 参考 17-lang | draw/README.md 顶部 |
 | i18n 决策来源 | 本文档(2026-10-21 commit 已沉淀) |
